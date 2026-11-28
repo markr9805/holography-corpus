@@ -1,19 +1,20 @@
 {
-  "generated": "2026-10-27T07:27:07.016097",
+  "generated": "2026-11-28T16:20:23.202110",
   "source": "holographyforum.org",
-  "total_topics": 3371,
-  "total_posts": 32063,
+  "total_topics": 3521,
+  "total_posts": 32217,
   "forum_counts": {
-    "Techniques": 430,
+    "Techniques": 432,
     "AgX": 67,
     "Optics": 36,
-    "DCG": 160,
+    "DCG": 162,
     "Events": 28,
     "Equipment": 191,
     "Gallery": 299,
     "General-Old": 1921,
     "General-New": 5,
-    "Beginners": 234
+    "Beginners": 234,
+    "FB": 146
   },
   "forums": {
     "30": {
@@ -95,6 +96,10 @@
     "54": {
       "name": "The Dump",
       "short": "Dump"
+    },
+    "FB": {
+      "name": "Facebook Holography Forum",
+      "short": "FB"
     }
   },
   "categories": {
@@ -366,7 +371,7 @@
       ]
     },
     "Martin": {
-      "count": 445,
+      "count": 446,
       "topics": [
         10003,
         10295,
@@ -404,6 +409,7 @@
         11474,
         11488,
         115,
+        11510,
         121,
         138,
         148,
@@ -416,8 +422,7 @@
         2,
         200,
         218,
-        220,
-        247
+        220
       ]
     },
     "Sergio": {
@@ -561,7 +566,7 @@
       ]
     },
     "Manul": {
-      "count": 14,
+      "count": 15,
       "topics": [
         10003,
         11146,
@@ -576,11 +581,12 @@
         11487,
         11489,
         11491,
-        11492
+        11492,
+        11510
       ]
     },
     "Colin Kaminski": {
-      "count": 1147,
+      "count": 1148,
       "topics": [
         1008,
         1076,
@@ -895,7 +901,7 @@
       ]
     },
     "Joe Farina": {
-      "count": 546,
+      "count": 547,
       "topics": [
         1008,
         1011,
@@ -2142,9 +2148,10 @@
       ]
     },
     "Ramunas Bakanas": {
-      "count": 1,
+      "count": 2,
       "topics": [
-        10884
+        10884,
+        999168
       ]
     },
     "shoreon": {
@@ -2971,7 +2978,7 @@
       ]
     },
     "whoiswei": {
-      "count": 9,
+      "count": 11,
       "topics": [
         11343,
         11432,
@@ -2981,7 +2988,9 @@
         11497,
         11502,
         11504,
-        11505
+        11505,
+        11508,
+        11509
       ]
     },
     "Tradingcardgamelover": {
@@ -3608,7 +3617,7 @@
       ]
     },
     "Jeffrey Weil": {
-      "count": 175,
+      "count": 176,
       "topics": [
         115,
         116,
@@ -3699,6 +3708,16 @@
       "count": 1,
       "topics": [
         11507
+      ]
+    },
+    "gezzer": {
+      "count": 5,
+      "topics": [
+        11511,
+        8470,
+        8473,
+        8475,
+        90
       ]
     },
     "John Sonley": {
@@ -8898,15 +8917,6 @@
         8467
       ]
     },
-    "gezzer": {
-      "count": 4,
-      "topics": [
-        8470,
-        8473,
-        8475,
-        90
-      ]
-    },
     "ThePhotoChemist": {
       "count": 1,
       "topics": [
@@ -9219,10 +9229,79 @@
         90
       ]
     },
+    "Graham Coventry": {
+      "count": 1,
+      "topics": [
+        900925
+      ]
+    },
+    "Jennifer Lehman": {
+      "count": 2,
+      "topics": [
+        900934,
+        965348
+      ]
+    },
     "metalstar": {
       "count": 1,
       "topics": [
         901
+      ]
+    },
+    "Jacques Desbiens": {
+      "count": 2,
+      "topics": [
+        901973,
+        993184
+      ]
+    },
+    "Phil Bergeron": {
+      "count": 3,
+      "topics": [
+        904899,
+        915184,
+        956549
+      ]
+    },
+    "Josh Dellay": {
+      "count": 6,
+      "topics": [
+        906980,
+        908749,
+        909002,
+        914390,
+        963402,
+        990368
+      ]
+    },
+    "Holografie Wolfgang Ploenes": {
+      "count": 2,
+      "topics": [
+        907493,
+        938915
+      ]
+    },
+    "Eddie Wiercioch": {
+      "count": 9,
+      "topics": [
+        907905,
+        907942,
+        926689,
+        938598,
+        947743,
+        954086,
+        969501,
+        970650,
+        995110
+      ]
+    },
+    "Abe Rezny": {
+      "count": 4,
+      "topics": [
+        908967,
+        917314,
+        943537,
+        948011
       ]
     },
     "hkvietok": {
@@ -9231,16 +9310,168 @@
         910
       ]
     },
+    "Newbie Holo": {
+      "count": 2,
+      "topics": [
+        913470,
+        923478
+      ]
+    },
+    "Eric Kirsten": {
+      "count": 1,
+      "topics": [
+        914731
+      ]
+    },
+    "Matthew Willis": {
+      "count": 3,
+      "topics": [
+        915578,
+        988249,
+        995832
+      ]
+    },
+    "Bob Hess": {
+      "count": 3,
+      "topics": [
+        915646,
+        944071,
+        949995
+      ]
+    },
+    "Jerad Spencer": {
+      "count": 1,
+      "topics": [
+        916126
+      ]
+    },
+    "Michael Brown": {
+      "count": 1,
+      "topics": [
+        918398
+      ]
+    },
+    "Adric Menning": {
+      "count": 1,
+      "topics": [
+        918465
+      ]
+    },
+    "Micah McCarty Carlton · Follow": {
+      "count": 1,
+      "topics": [
+        918540
+      ]
+    },
+    "Dave Battin": {
+      "count": 10,
+      "topics": [
+        918768,
+        919322,
+        921442,
+        926209,
+        935549,
+        944574,
+        944857,
+        965914,
+        993076,
+        993544
+      ]
+    },
     "Khushbu": {
       "count": 1,
       "topics": [
         919
       ]
     },
+    "Shane Belden": {
+      "count": 1,
+      "topics": [
+        919247
+      ]
+    },
+    "Joseph Burns": {
+      "count": 3,
+      "topics": [
+        921051,
+        976745,
+        982665
+      ]
+    },
+    "Justin Hughes": {
+      "count": 1,
+      "topics": [
+        921263
+      ]
+    },
+    "Pearl V John": {
+      "count": 4,
+      "topics": [
+        922225,
+        927594,
+        942007,
+        949615
+      ]
+    },
+    "Trayce Linneman": {
+      "count": 1,
+      "topics": [
+        922352
+      ]
+    },
+    "Rayvel": {
+      "count": 7,
+      "topics": [
+        923558,
+        930229,
+        947270,
+        948419,
+        964136,
+        989569,
+        994052
+      ]
+    },
+    "Christian Bennett · Follow": {
+      "count": 6,
+      "topics": [
+        925076,
+        929819,
+        938803,
+        946284,
+        959952,
+        994016
+      ]
+    },
     "gorsholoforum": {
       "count": 1,
       "topics": [
         926
+      ]
+    },
+    "Terry Barnes": {
+      "count": 1,
+      "topics": [
+        927603
+      ]
+    },
+    "Kirra-Leigh Williams · Follow": {
+      "count": 1,
+      "topics": [
+        928517
+      ]
+    },
+    "Sam Platten": {
+      "count": 1,
+      "topics": [
+        928985
+      ]
+    },
+    "Oliver Barrett": {
+      "count": 3,
+      "topics": [
+        931273,
+        985319,
+        992324
       ]
     },
     "Detlev": {
@@ -9255,16 +9486,179 @@
         9328
       ]
     },
+    "Marcie Merryman": {
+      "count": 1,
+      "topics": [
+        933042
+      ]
+    },
+    "Mark Siegel": {
+      "count": 2,
+      "topics": [
+        933241,
+        954345
+      ]
+    },
     "mholzbach": {
       "count": 1,
       "topics": [
         935
       ]
     },
+    "Museum of Holography Verified accountAccounts with a verifie": {
+      "count": 1,
+      "topics": [
+        935300
+      ]
+    },
+    "Amanda Kimberly": {
+      "count": 1,
+      "topics": [
+        935460
+      ]
+    },
+    "Sam Moree": {
+      "count": 3,
+      "topics": [
+        935640,
+        965393,
+        965491
+      ]
+    },
+    "Linda Law": {
+      "count": 1,
+      "topics": [
+        938749
+      ]
+    },
+    "Winfield Christopher Moses": {
+      "count": 1,
+      "topics": [
+        941284
+      ]
+    },
+    "J.R. Holman · Follow": {
+      "count": 1,
+      "topics": [
+        944760
+      ]
+    },
+    "Alex Chan": {
+      "count": 2,
+      "topics": [
+        945174,
+        964138
+      ]
+    },
+    "M Melissa Crenshaw": {
+      "count": 1,
+      "topics": [
+        947744
+      ]
+    },
+    "Chase Warren": {
+      "count": 1,
+      "topics": [
+        950166
+      ]
+    },
+    "Mark Osterman · Follow": {
+      "count": 1,
+      "topics": [
+        950432
+      ]
+    },
+    "Mitch K Downey · Follow": {
+      "count": 1,
+      "topics": [
+        952107
+      ]
+    },
+    "608Trayce": {
+      "count": 1,
+      "topics": [
+        952220
+      ]
+    },
+    "Alari Hanacher": {
+      "count": 1,
+      "topics": [
+        954394
+      ]
+    },
+    "Huertas Urbanas": {
+      "count": 2,
+      "topics": [
+        955663,
+        962938
+      ]
+    },
+    "Mark Diamond": {
+      "count": 1,
+      "topics": [
+        955924
+      ]
+    },
+    "Conte Allesandro Basilico": {
+      "count": 2,
+      "topics": [
+        956318,
+        967742
+      ]
+    },
+    "Rebecca Johnson": {
+      "count": 2,
+      "topics": [
+        957365,
+        976581
+      ]
+    },
+    "Stephen Buddha Leafloor": {
+      "count": 1,
+      "topics": [
+        957862
+      ]
+    },
+    "Guillermo Federico Heinze": {
+      "count": 1,
+      "topics": [
+        958753
+      ]
+    },
+    "Dave Jozaitis": {
+      "count": 1,
+      "topics": [
+        958944
+      ]
+    },
+    "Nick Melendez": {
+      "count": 1,
+      "topics": [
+        960730
+      ]
+    },
+    "Chris Lucas": {
+      "count": 1,
+      "topics": [
+        962053
+      ]
+    },
     "skappy": {
       "count": 1,
       "topics": [
         9626
+      ]
+    },
+    "Daniel Parrott": {
+      "count": 1,
+      "topics": [
+        964074
+      ]
+    },
+    "Richard Osada": {
+      "count": 1,
+      "topics": [
+        965319
       ]
     },
     "Gianfranco Salino": {
@@ -9274,16 +9668,152 @@
         9662
       ]
     },
+    "Bastian Schmelzer": {
+      "count": 1,
+      "topics": [
+        966301
+      ]
+    },
+    "Skinner Le": {
+      "count": 1,
+      "topics": [
+        966992
+      ]
+    },
+    "Pete Rogina": {
+      "count": 1,
+      "topics": [
+        967050
+      ]
+    },
     "drsagarjawale": {
       "count": 1,
       "topics": [
         9684
       ]
     },
+    "Peter Scheir": {
+      "count": 3,
+      "topics": [
+        968406,
+        970815,
+        971178
+      ]
+    },
+    "John D Brown": {
+      "count": 1,
+      "topics": [
+        968628
+      ]
+    },
+    "Alessandro Corrias": {
+      "count": 1,
+      "topics": [
+        969043
+      ]
+    },
+    "Drew Coleman": {
+      "count": 1,
+      "topics": [
+        969618
+      ]
+    },
+    "Steve Slater": {
+      "count": 1,
+      "topics": [
+        972261
+      ]
+    },
+    "Pete Rogina · Follow": {
+      "count": 1,
+      "topics": [
+        972551
+      ]
+    },
+    "Chris Levine": {
+      "count": 1,
+      "topics": [
+        976696
+      ]
+    },
+    "Matthias Soellner": {
+      "count": 1,
+      "topics": [
+        979825
+      ]
+    },
+    "Sam Platten · Follow": {
+      "count": 2,
+      "topics": [
+        980986,
+        995959
+      ]
+    },
+    "Holo Inc.": {
+      "count": 2,
+      "topics": [
+        981421,
+        982639
+      ]
+    },
+    "Alex Chan is feeling cool.": {
+      "count": 1,
+      "topics": [
+        984419
+      ]
+    },
+    "Anonymous participant": {
+      "count": 1,
+      "topics": [
+        988116
+      ]
+    },
+    "Jon Seymour": {
+      "count": 1,
+      "topics": [
+        988204
+      ]
+    },
+    "Philippe Gentet": {
+      "count": 1,
+      "topics": [
+        989894
+      ]
+    },
+    "Ferruccio Fabbri": {
+      "count": 1,
+      "topics": [
+        992212
+      ]
+    },
+    "Benoît Skubich · Follow": {
+      "count": 1,
+      "topics": [
+        992401
+      ]
+    },
+    "Jason Arthur Sapan is with Eddie Wiercioch in Hawaii.": {
+      "count": 1,
+      "topics": [
+        993634
+      ]
+    },
     "Mellero": {
       "count": 1,
       "topics": [
         9937
+      ]
+    },
+    "Rosario Mercadante": {
+      "count": 1,
+      "topics": [
+        993921
+      ]
+    },
+    "Kirra-Leigh Williams": {
+      "count": 1,
+      "topics": [
+        995775
       ]
     },
     "MichaelWais": {
@@ -9297,9 +9827,227 @@
       "topics": [
         9964
       ]
+    },
+    "Sy Rivers": {
+      "count": 1,
+      "topics": [
+        996606
+      ]
+    },
+    "Esmeralda Valdez": {
+      "count": 1,
+      "topics": [
+        996882
+      ]
+    },
+    "Dave Candelstick": {
+      "count": 1,
+      "topics": [
+        999407
+      ]
     }
   },
   "entries": [
+    {
+      "id": "forum-11511",
+      "type": "forum-thread",
+      "forum_id": 7,
+      "forum": "DCG",
+      "forum_full": "DCG - Dichromated Gelatin",
+      "category": "techniques",
+      "topic_id": 11511,
+      "title": "Can DCG be coated directly on spin coater?",
+      "authors": [
+        "gezzer"
+      ],
+      "post_count": 1,
+      "views": 59,
+      "date_start": "2026-11-24",
+      "date_end": "2026-11-24",
+      "excerpt": "Hello all, I've recently acquired a PL530 laser unit and trying to shoot holograms. I have been researching this topic for a long while but the only hands on experience I have is a few trials with an unknown laser and failures apart from some colorful fringes, from 10 years ago. I've tested the unit with a quick and dirty michelson interferometer, it is cohorent to 5 meters which is the maximum I was able to test. Also I tracked single glass reflection interference pattern over an hour, on…",
+      "url": "https://holographyforum.org/viewtopic.php?t=11511",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-944760",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 944760,
+      "title": "Nice reminds me of the art of making paper weights saw it on cbs Sunda",
+      "authors": [
+        "J.R. Holman · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-11-21",
+      "date_end": "2026-11-21",
+      "excerpt": "Nice reminds me of the art of making paper weights saw it on cbs Sunday mornings. How much magic you can put in a glass and th… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-960730",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 960730,
+      "title": "Happy to join and learn! Still getting all my equipment but I have run",
+      "authors": [
+        "Nick Melendez"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-11-21",
+      "date_end": "2026-11-21",
+      "excerpt": "Happy to join and learn! Still getting all my equipment but I have run some test holograms with a temporary setup. Im mostly interested in reflection holograms for some art projects I hope to show in the future!",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-972551",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 972551,
+      "title": "Scrolled past this oldie but goodie. Video was from December 2015. Hol",
+      "authors": [
+        "Pete Rogina · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-11-21",
+      "date_end": "2026-11-21",
+      "excerpt": "Scrolled past this oldie but goodie. Video was from December 2015. Hologram was from significantly before then. I’m guessing early to mid 90s.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-989894",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 989894,
+      "title": "Friday’s Hologram: “The Snake” A 15 × 20 cm CHIMERA hologram recorded ",
+      "authors": [
+        "Philippe Gentet"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-11-21",
+      "date_end": "2026-11-21",
+      "excerpt": "Friday’s Hologram: “The Snake” A 15 × 20 cm CHIMERA hologram recorded using holostereosynthesis.… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-992401",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 992401,
+      "title": "I just played around with Fable this morning, and it made me this mind",
+      "authors": [
+        "Benoît Skubich · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-11-21",
+      "date_end": "2026-11-21",
+      "excerpt": "I just played around with Fable this morning, and it made me this mind-blowing optical breadboard simulator dedicated to holography, with tons of presets. It can even s… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-11510",
+      "type": "forum-thread",
+      "forum_id": 7,
+      "forum": "DCG",
+      "forum_full": "DCG - Dichromated Gelatin",
+      "category": "techniques",
+      "topic_id": 11510,
+      "title": "Spectrally sensitized ferric gelatin (FEG)",
+      "authors": [
+        "Martin",
+        "Manul"
+      ],
+      "post_count": 3,
+      "views": 49,
+      "date_start": "2026-11-18",
+      "date_end": "2026-11-19",
+      "excerpt": "Among the possible gelatin-based dichromate replacements (ferric gelatin, diazo gelatin, manganese gelatin), ferric gelatin looks like the most promising. It appears that there has been some discussion about ferric gelatin (FEG) on Facebook recently. It was dealing with spectral sensitization, I was told (being not on FB). Right at the start around 2008 I was looking for options to spectrally sensitize ferric gelatin. Unfortunately, with pure ferric gelatin, based on FAO or FAC, I did not…",
+      "url": "https://holographyforum.org/viewtopic.php?t=11510",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-11509",
+      "type": "forum-thread",
+      "forum_id": 5,
+      "forum": "Techniques",
+      "forum_full": "Techniques",
+      "category": "techniques",
+      "topic_id": 11509,
+      "title": "Possible inexpensive light meter",
+      "authors": [
+        "Joe Farina",
+        "whoiswei"
+      ],
+      "post_count": 2,
+      "views": 22,
+      "date_start": "2026-11-10",
+      "date_end": "2026-11-11",
+      "excerpt": "These types of light meter might be useful for lower-powered laser measurements: https://www.ebay.com/itm/397775363015 https://www.amazon.com/dp/B0DPHCQ26B?pl ... lphphpc They are LUX meters. With mine, I added a piece of acrylic rod attached to the end cap, at a 90 degree angle, to serve as a light guide for tight spaces. This works fine for relative measurements of object beam and reference beam intensities. I want to test it also for mW/cm2 measurements, which would make it more useful. From…",
+      "url": "https://holographyforum.org/viewtopic.php?t=11509",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-11508",
+      "type": "forum-thread",
+      "forum_id": 5,
+      "forum": "Techniques",
+      "forum_full": "Techniques",
+      "category": "techniques",
+      "topic_id": 11508,
+      "title": "The PL530 Temperature Control and Drive System is now officially open-sourced!The repository can be found at: https://gi",
+      "authors": [
+        "whoiswei"
+      ],
+      "post_count": 2,
+      "views": 26,
+      "date_start": "2026-11-06",
+      "date_end": "2026-11-06",
+      "excerpt": "The repository can be found at: https://github.com/whoiswei114514/PL530-TEC/. I'm not entirely sure which forum section this is best suited for, but it's genuinely very useful, isn't it? It supports temperature tuning via a WebUI, but for other parameters, you still have to manually tweak the potentiometers. Furthermore, while the temperature control algorithm actually has some inherent flaws, it is perfectly adequate for holography. Based on my testing, it can maintain the stability of the SLM…",
+      "url": "https://holographyforum.org/viewtopic.php?t=11508",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
     {
       "id": "forum-11507",
       "type": "forum-thread",
@@ -9323,6 +10071,160 @@
       "is_locked": null
     },
     {
+      "id": "forum-938749",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 938749,
+      "title": "Join us on Saturday, October 17th for the first of a series of monthly",
+      "authors": [
+        "Linda Law"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-10-17",
+      "date_end": "2026-10-17",
+      "excerpt": "Join us on Saturday, October 17th for the first of a series of monthly seminars offered by the Virtual Museum of Holography. www.vmoholo.com. As interest in Holography reawakens with new technology, an expanding wave of young artists and enthusiasts, more exhibitions, and a growing number of centers offering instruction on how to make holograms, the Virtual Museum of Holography is offering these seminars as a way to spread the word. By bringing our international audience together to meet the…",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-962053",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 962053,
+      "title": "Shown is a ca 1986 dichromate 24x24inch by Jim Gibb of the then LA Hol",
+      "authors": [
+        "Chris Lucas"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-10-17",
+      "date_end": "2026-10-17",
+      "excerpt": "Shown is a ca 1986 dichromate 24x24inch by Jim Gibb of the then LA Holographics. I'm taking offers. I have a number of them, including the one in the bar scene in the movie Neon City. Need a new AC system.... It is pretty amazing image and one of the early real living color Dichromates. If you collect, this is a grail class image. Own it.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-965393",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 965393,
+      "title": "Saw Jacques Desbiens' extraordinary digital hologram\" Tractatus Hologr",
+      "authors": [
+        "Sam Moree"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-10-17",
+      "date_end": "2026-10-17",
+      "excerpt": "Saw Jacques Desbiens' extraordinary digital hologram\" Tractatus Holographis\" again, at the SVA Gallery 601 West 26th Street. NY NY. See it before the closing on October 30th.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-962938",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 962938,
+      "title": "https://youtu.be/HvI4umWsMYc?si=fc8wzt2D-fblg4_n This historic hologra",
+      "authors": [
+        "Huertas Urbanas"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-10-10",
+      "date_end": "2026-10-10",
+      "excerpt": "https://youtu.be/HvI4umWsMYc?si=fc8wzt2D-fblg4n This historic hologram has been illuminated with a A beam of light, only red. Then I used a high-quality camera and lens to capture the details. I don't know if I could get a better video of the holographic piece... But I think it's a good result and I'll try better in the future.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-942007",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 942007,
+      "title": "Hiya, are there any holographers in the UK who rent out facilites? I a",
+      "authors": [
+        "Pearl V John"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-10-03",
+      "date_end": "2026-10-03",
+      "excerpt": "Hiya, are there any holographers in the UK who rent out facilites? I am looking for use of a table, optics and laser for a week to make a 30 x 40cm?",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-955663",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 955663,
+      "title": "https://youtu.be/sLOTzTk7Hxk?si=lZXgMZPEAZ-Pr9Hs Hello, I hope everyon",
+      "authors": [
+        "Huertas Urbanas"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-10-03",
+      "date_end": "2026-10-03",
+      "excerpt": "https://youtu.be/sLOTzTk7Hxk?si=lZXgMZPEAZ-Pr9Hs Hello, I hope everyone is well. This is my first post on this forum.I think I've done a pretty good job reconstructing Rob Taylor's tiger. I hope you enjoy it.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-976745",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 976745,
+      "title": "I have an out of warranty Newport 918D-SL-OD3 light meter detector tha",
+      "authors": [
+        "Joseph Burns"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-10-03",
+      "date_end": "2026-10-03",
+      "excerpt": "I have an out of warranty Newport 918D-SL-OD3 light meter detector that has stopped working because the wires from the cable have either become disconnected inside the detector head or frayed. I see three screws on the back of the detector and it seems like it would be straight forward to remove them and fix the wires. Google warns strongly against trying to disassemble it. I'm wondering if anyone here has had experience trying to fi… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
       "id": "forum-11506",
       "type": "forum-thread",
       "forum_id": 6,
@@ -9341,6 +10243,72 @@
       "date_end": "2026-10-03",
       "excerpt": "Hello! I'm interested in learning how to make holograms. I've seen a kit available online, but I thought maybe it would be a good idea to research a bit more to learn the process. There aren't a ton of YouTube videos about making holograms. What kind of laser and setup do I need? Where can I read more about the process?",
       "url": "https://holographyforum.org/viewtopic.php?t=11506",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-964138",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 964138,
+      "title": "An old multiplexed analog holographic technique. There is no concept o",
+      "authors": [
+        "Alex Chan"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-09-26",
+      "date_end": "2026-09-26",
+      "excerpt": "An old multiplexed analog holographic technique. There is no concept of \"hogel size\" and no pixelated graininess. It offers only horizontal parallax, yet the image quality is exquisitely detailed.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-993184",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 993184,
+      "title": "Computer Generated Holography - Concepts, Techniques & Effects An onli",
+      "authors": [
+        "Jacques Desbiens"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-09-19",
+      "date_end": "2026-09-19",
+      "excerpt": "Computer Generated Holography - Concepts, Techniques & Effects An online course by Jacques Desbiens Learn how to create content for computer generated holograms. This course will introduce you to the creative and efficient composition of dynamic, optically interactive three-dimensional image making for Synthetic Holography.… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-993544",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 993544,
+      "title": "By the way, if someone is in need for the equipment which is cappabe p",
+      "authors": [
+        "Dave Battin"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-09-19",
+      "date_end": "2026-09-19",
+      "excerpt": "By the way, if someone is in need for the equipment which is cappabe producing such holograms, let me know. Geola have in stoc… See more",
+      "url": "",
       "has_attachments": false,
       "is_sticky": null,
       "is_locked": null
@@ -9391,6 +10359,28 @@
       "is_locked": null
     },
     {
+      "id": "forum-933042",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 933042,
+      "title": "Gloria Steinem has died. In 1987 I curated the show The Holographic In",
+      "authors": [
+        "Marcie Merryman"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-09-05",
+      "date_end": "2026-09-05",
+      "excerpt": "Gloria Steinem has died. In 1987 I curated the show The Holographic Instant at the Museum of Holography in New York City. She participated. Ana Maria Nicholson made a pulse portrait of her. Steinem was a lovely human being.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
       "id": "forum-11503",
       "type": "forum-thread",
       "forum_id": 6,
@@ -9409,6 +10399,72 @@
       "date_end": "2026-09-26",
       "excerpt": "We are trying to create a reflective hologram with little success. Below is a picture of our setup. https://imgur.com/a/T6xR2oj https://imgur.com/a/Rfmflj7 We are using a 632.8 nm He - Ne laser. Here is the film we are using. https://solutions.covestro.com/en/produ ... 0086194384 We have a power reading of 44.5 μW (does this seem right for our size laser? There could be an error in our calculations) We tried what we thought was the right exposure time of 12 minutes. We later tried longer…",
       "url": "https://holographyforum.org/viewtopic.php?t=11503",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-909002",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 909002,
+      "title": "Back to making compositions of light now that my studio is back up and",
+      "authors": [
+        "Josh Dellay"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-08-22",
+      "date_end": "2026-08-22",
+      "excerpt": "Back to making compositions of light now that my studio is back up and running. This is my latest piece which I plan to donate to my local church. I’m always so excited how these holograms seem to find their own natural way of fitting together.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-967742",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 967742,
+      "title": "Does anyone know what chemicals might be used in this dry, self-develo",
+      "authors": [
+        "Conte Allesandro Basilico"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-08-22",
+      "date_end": "2026-08-22",
+      "excerpt": "Does anyone know what chemicals might be used in this dry, self-developing films from litiholo.com Or does anyone own this kit and can tell me details about its construction?",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-918540",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 918540,
+      "title": "As I recall, we mass produced that at Third Dimension Ltd in Kilburn L",
+      "authors": [
+        "Micah McCarty Carlton · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-08-15",
+      "date_end": "2026-08-15",
+      "excerpt": "As I recall, we mass produced that at Third Dimension Ltd in Kilburn London around 1982 mastered by Dr Paul Paul Dunn it looks… See more",
+      "url": "",
       "has_attachments": false,
       "is_sticky": null,
       "is_locked": null
@@ -9458,6 +10514,50 @@
       "is_locked": null
     },
     {
+      "id": "forum-982665",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 982665,
+      "title": "Another sometime holographic artist gone. Her 3rd husband, Peter Van R",
+      "authors": [
+        "Joseph Burns"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-08-01",
+      "date_end": "2026-08-01",
+      "excerpt": "Another sometime holographic artist gone. Her 3rd husband, Peter Van Riper, was an early holographer and collaborator with Lloyd Cross in an early holographic art venture, Editions Inc, along with Peter Nicholson. Her later Multiplex dance holograms with Lloyd Cross continue to be widely exhibited. RIP Simone Forti .",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-984419",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 984419,
+      "title": "Mark Diamond took a fabulous picture of all the attendees of the 2006 ",
+      "authors": [
+        "Alex Chan is feeling cool."
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-08-01",
+      "date_end": "2026-08-01",
+      "excerpt": "Mark Diamond took a fabulous picture of all the attendees of the 2006 ISDH in Wales wearing them at a party after i had given … See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
       "id": "forum-11499",
       "type": "forum-thread",
       "forum_id": 5,
@@ -9497,6 +10597,50 @@
       "date_end": "2026-07-25",
       "excerpt": "I’m in touch with a company that claims to be able to produce green sensitive silver halide plates equivalent to the Slavich PFG-03 up to 10”x12”. My personal interest is plates 12x16” up to 12x20” which they say they are looking into making. I know Josh Dellay is trying to learn to make silver halide plates and has at least one other “iron in the fire” for some type of new silver halide plate manufacturer. This would be an alternative to the currently unavailable Slavich plates and the…",
       "url": "https://holographyforum.org/viewtopic.php?t=11500",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-922352",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 922352,
+      "title": "Is anyone on here doing commission stuff? I have an inbox full of peop",
+      "authors": [
+        "Trayce Linneman"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-07-25",
+      "date_end": "2026-07-25",
+      "excerpt": "Is anyone on here doing commission stuff? I have an inbox full of people trying to get work done but I am a noob lol and still setting up my lab",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-928517",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 928517,
+      "title": "I was responsible for all originations at Applied and held a list of a",
+      "authors": [
+        "Kirra-Leigh Williams · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-07-25",
+      "date_end": "2026-07-25",
+      "excerpt": "I was responsible for all originations at Applied and held a list of all originations completed, but there is no record of App… See more",
+      "url": "",
       "has_attachments": false,
       "is_sticky": null,
       "is_locked": null
@@ -9548,6 +10692,72 @@
       "is_locked": null
     },
     {
+      "id": "forum-954394",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 954394,
+      "title": "Friday's Hologram! \"Lucy\" – H2 test hologram (10 × 15 cm). This analog",
+      "authors": [
+        "Alari Hanacher"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-07-11",
+      "date_end": "2026-07-11",
+      "excerpt": "Friday's Hologram! \"Lucy\" – H2 test hologram (10 × 15 cm). This analog test hologram was recorded on an Ultimate U04 holographic plate during a visit from my nephew,… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-965319",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 965319,
+      "title": "I finally got this shark out of the crate. I couldn't get a good angle",
+      "authors": [
+        "Richard Osada"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-07-11",
+      "date_end": "2026-07-11",
+      "excerpt": "I finally got this shark out of the crate. I couldn't get a good angle to light while hanging so I set it on the floor. I was a little worried but the image is still there. It's about 40\" x 30\". From Holographics North.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-969618",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 969618,
+      "title": "Two models by George Sivy, mastered by me, ganged for production by Bi",
+      "authors": [
+        "Drew Coleman"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-07-11",
+      "date_end": "2026-07-11",
+      "excerpt": "Two models by George Sivy, mastered by me, ganged for production by Bill Molteni, and mass produced by Polaroid who paid us al… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
       "id": "forum-11495",
       "type": "forum-thread",
       "forum_id": 6,
@@ -9594,6 +10804,72 @@
       "is_locked": null
     },
     {
+      "id": "forum-933241",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 933241,
+      "title": "Created this for a PBS promotion With Dave Battin Many late nights mak",
+      "authors": [
+        "Mark Siegel"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-07-04",
+      "date_end": "2026-07-04",
+      "excerpt": "Created this for a PBS promotion With Dave Battin Many late nights making our own film with the base of Knox gelatin and ammonium dichromate!￼",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-952220",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 952220,
+      "title": "I AM SO GRATEFUL FOR ALL MY NEW FRIENDS IN THE FIELD OF #HOLOGRAPHY! T",
+      "authors": [
+        "608Trayce"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-07-04",
+      "date_end": "2026-07-04",
+      "excerpt": "I AM SO GRATEFUL FOR ALL MY NEW FRIENDS IN THE FIELD OF HOLOGRAPHY! THEY TRULY ARE A HELPFUL BUNCH! I AM SO EXCITED TO SEE WHAT I CAN CONTRIBUTE TO THIS WORLD OF LIG… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-970815",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 970815,
+      "title": "Holo Chicago by Jon Seymour was, IMHO, one of the best hologram exhibi",
+      "authors": [
+        "Peter Scheir"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-07-04",
+      "date_end": "2026-07-04",
+      "excerpt": "Holo Chicago by Jon Seymour was, IMHO, one of the best hologram exhibits I've had the pleasure of attending! And to do so with such a large and wonderful group of peopl… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
       "id": "forum-11494",
       "type": "forum-thread",
       "forum_id": 7,
@@ -9613,6 +10889,28 @@
       "excerpt": "Having bought a DSLR camera, I wanted to test it here on the forum, by taking a photo of a graph obtained from Google AI. My last SLR was a silver halide film camera in the 1990's. Technology sure does move fast with regards to cameras. This is just an entry-level Olympus OM-D E-M10 Mark IV, but the features seem mind-boggling to an old person like me. I disabled the auto-focus and used manual focus with an f-stop all the way down to f-22, and even then it took a decent picture just being held…",
       "url": "https://holographyforum.org/viewtopic.php?t=11494",
       "has_attachments": true,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-927594",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 927594,
+      "title": "A perfect day for a holographic window on my houseboat. One of mine fr",
+      "authors": [
+        "Pearl V John"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-06-27",
+      "date_end": "2026-06-27",
+      "excerpt": "A perfect day for a holographic window on my houseboat. One of mine from the RCA in the 1990's when I almost took having access to a Ruby pulse laser, a 75mW argon, and a massive collimating mirror to play with for granted. AND having Rob Munday, Jonathan Cope and @Jim Mcintyre around as teachers and Susan Cowles to inspire me.",
+      "url": "",
+      "has_attachments": false,
       "is_sticky": null,
       "is_locked": null
     },
@@ -9640,6 +10938,424 @@
       "is_locked": null
     },
     {
+      "id": "forum-900925",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 900925,
+      "title": "Some of these pendants were done by holex holograms out of Norristown.",
+      "authors": [
+        "Graham Coventry"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-06-20",
+      "date_end": "2026-06-20",
+      "excerpt": "Some of these pendants were done by holex holograms out of Norristown. I recognize the pyramid, the rose as something we produ… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-918398",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 918398,
+      "title": "I attended an exhibition of holograms today in Chicago. I was able to ",
+      "authors": [
+        "Michael Brown"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-06-20",
+      "date_end": "2026-06-20",
+      "excerpt": "I attended an exhibition of holograms today in Chicago. I was able to use my iPhone to take some spatial photos and converted them to side by side for posting here.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-941284",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 941284,
+      "title": "Just a general question - do you bother to characterize the vibrations",
+      "authors": [
+        "Winfield Christopher Moses"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-06-20",
+      "date_end": "2026-06-20",
+      "excerpt": "Just a general question - do you bother to characterize the vibrations of your holography platform before shooting? If so, what techniques do you use? What sort of vibrations do you have?",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-949615",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 949615,
+      "title": "Hi Pearl. Im sure this was one of Chris Lambert’s/Laza Holograms clock",
+      "authors": [
+        "Pearl V John"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-06-20",
+      "date_end": "2026-06-20",
+      "excerpt": "Hi Pearl. Im sure this was one of Chris Lambert’s/Laza Holograms clocks. If so, i may have some in my barn in France. I am not… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-954345",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 954345,
+      "title": "8x10 Dichromate To fold twist. Typical hologram of a skull wearing a t",
+      "authors": [
+        "Mark Siegel"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-06-13",
+      "date_end": "2026-06-13",
+      "excerpt": "8x10 Dichromate To fold twist. Typical hologram of a skull wearing a typical hologram of eyeglasses with eyeballs in them. Ho… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-919247",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 919247,
+      "title": "Close Encounters Hologram Pendants I have a few of these pendants for ",
+      "authors": [
+        "Shane Belden"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-06-06",
+      "date_end": "2026-06-06",
+      "excerpt": "Close Encounters Hologram Pendants I have a few of these pendants for sale if anyone is interested. I believe they were created by Richard Rallison but please correct me if I’m wrong. I can do $40 each through PayPal (F&F) or $45 on eBay plus shipping. US shipping would be $6 and international shipping would be calculated by eBay. (must run international through eBay).",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-944574",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 944574,
+      "title": "When I was at 3rd Dimension in London we made a martini glass hologram",
+      "authors": [
+        "Dave Battin"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-06-06",
+      "date_end": "2026-06-06",
+      "excerpt": "When I was at 3rd Dimension in London we made a martini glass hologram which sold quite well. How that was 300 years ago in t… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-966992",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 966992,
+      "title": "Sculpted this face and captured it in a holo!",
+      "authors": [
+        "Skinner Le"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-05-30",
+      "date_end": "2026-05-30",
+      "excerpt": "Sculpted this face and captured it in a holo!",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-985319",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 985319,
+      "title": "I placed a photopolymer order from Litiholo 1 month ago. I've not been",
+      "authors": [
+        "Oliver Barrett"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-05-30",
+      "date_end": "2026-05-30",
+      "excerpt": "I placed a photopolymer order from Litiholo 1 month ago. I've not been able to reach them vis phone or email messages about their shipping status. They have charged my credit card. Might anyone have purchased plates from them recently or have current information on them? I gather that their photopolymer source overseas might be having trouble shipping due to international tensions.Fortunately I was able to get Bayfol material fr… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-917314",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 917314,
+      "title": "11x14 holo- history Pioneers from 1970-Dr. Benton, Jody Burns, Dan & S",
+      "authors": [
+        "Abe Rezny"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-05-23",
+      "date_end": "2026-05-23",
+      "excerpt": "11x14 holo- history Pioneers from 1970-Dr. Benton, Jody Burns, Dan & Sam,Harriet Casdin Silver etc $600 edition of 10….",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-935549",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 935549,
+      "title": "Had some fun shooting this hologram on my kitchen counter and had a ro",
+      "authors": [
+        "Dave Battin"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-05-23",
+      "date_end": "2026-05-23",
+      "excerpt": "Had some fun shooting this hologram on my kitchen counter and had a room full of family nearby. Photopolymer film and PL-530 laser ,what a great combination!",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-993076",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 993076,
+      "title": "In need of a portable collimating mirror for some up coming work,it’s ",
+      "authors": [
+        "Dave Battin"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-05-23",
+      "date_end": "2026-05-23",
+      "excerpt": "In need of a portable collimating mirror for some up coming work,it’s a F7 ,w a 35”FL. And Is a perfect match to PL-530 w built the in fast lens …anxious to try it !",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-944071",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 944071,
+      "title": "Good. We used holography to record micro objects using microscopic sys",
+      "authors": [
+        "Bob Hess"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-05-16",
+      "date_end": "2026-05-16",
+      "excerpt": "Good. We used holography to record micro objects using microscopic system. A great achievement in 90 s",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-965348",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 965348,
+      "title": "Over the past year, I've been working on Dichromated gelatin (DCG) hol",
+      "authors": [
+        "Jennifer Lehman"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-05-09",
+      "date_end": "2026-05-09",
+      "excerpt": "Over the past year, I've been working on Dichromated gelatin (DCG) holography. It's been a lot of trial and error and learning a variety of the techniques that go with the medium. I've recently made some good progress with objects that came from my mom.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-968628",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 968628,
+      "title": "In a comment by Rob Munday, to a recent post, I noticed that Rob menti",
+      "authors": [
+        "John D Brown"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-05-09",
+      "date_end": "2026-05-09",
+      "excerpt": "In a comment by Rob Munday, to a recent post, I noticed that Rob mentioned Peter Woodd with the suffix RIP. I was surprised as I hadn’t heard that Peter had died and if there was a mention in this group, I had missed it. I discovered that Peter had died four years ago but he should be remembered by the Holography Community for his pioneering work in commercialising display holography. I first met him when he was Managing Director of Holoco Ltd. This was the company that was f… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-992324",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 992324,
+      "title": "Hello all, I have a question about blocking stray laser light while ma",
+      "authors": [
+        "Oliver Barrett"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-05-09",
+      "date_end": "2026-05-09",
+      "excerpt": "Hello all, I have a question about blocking stray laser light while making holograms. I will ensure that no laser light leakage reaches either the film holder or the object while the beam shutter is closed. What should I be aware of regarding isolating the object beam from the reference beam during exposure? Do I only need to ensure that there is no other reflected stray light coming from any of my optical fixture hardware (beside… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-904899",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 904899,
+      "title": "This collection of documents, called \"Sam's Laser FAQ\", has a truly im",
+      "authors": [
+        "Phil Bergeron"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-05-02",
+      "date_end": "2026-05-02",
+      "excerpt": "This collection of documents, called \"Sam's Laser FAQ\", has a truly immense amount of practical information on a variety of laser related topics. If you are already familiar with its scope, purpose, and general organization, go directly to Sam's Laser FAQ Table of Contents. However, if this is your....",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-965914",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 965914,
+      "title": "Amazing, So much creativity Bentons group had.",
+      "authors": [
+        "Dave Battin"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-05-02",
+      "date_end": "2026-05-02",
+      "excerpt": "Amazing, So much creativity Bentons group had.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-982639",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 982639,
+      "title": "Hi guys...our Chicago initiative is back on track, and we'll have lots",
+      "authors": [
+        "Holo Inc."
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-25",
+      "date_end": "2026-04-25",
+      "excerpt": "Hi guys...our Chicago initiative is back on track, and we'll have lots to share in the upcoming months. We are looking forward to working with many of you! Please follow along as we build a unique experience we hope will attract a new generation of holography aficionados! I'm Jon Seymour and thanks to M Melissa Crenshaw for all the years of hard work on this! Check out our new acquisition, Maze of Stairs by Jacques Desbiens at https://www.facebook.com/holochicago",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
       "id": "forum-11492",
       "type": "forum-thread",
       "forum_id": 7,
@@ -9659,6 +11375,204 @@
       "date_end": "2026-04-25",
       "excerpt": "I've had some crystallization problems with G307. It may be due to the cool temp of 16C (60F) used when drying. When immersing the gelatin layer in the 5% solution of potassium dichromate (with a little glycerol and Photo-flo), it comes out clear, but after drying a while, white crystals form, especially around the edges (where the coating is thin) but also sometimes as spots in the middle of the plate. My gelatin concentration is about 13%. Dave made a post a long time ago (it may have been in…",
       "url": "https://holographyforum.org/viewtopic.php?t=11492",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-907905",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 907905,
+      "title": "April 15th is the deadline for applying for the Phase Holography Insti",
+      "authors": [
+        "Eddie Wiercioch"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-18",
+      "date_end": "2026-04-18",
+      "excerpt": "April 15th is the deadline for applying for the Phase Holography Institute Scholarship to ISDH 2026! A decision will not be made until Monday, the 20th, so all the holo-procrastinators get a little more time to apply! Details here. https://isdh2026.org/.../phase-holography-institute...",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-918465",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 918465,
+      "title": "If you light one up properly and show a video we can tell you if it's ",
+      "authors": [
+        "Adric Menning"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-18",
+      "date_end": "2026-04-18",
+      "excerpt": "If you light one up properly and show a video we can tell you if it's a model, stereogram or 2D-3D.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-921263",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 921263,
+      "title": "hello all, I have a hologram from 30 years ago which has mostly been s",
+      "authors": [
+        "Justin Hughes"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-18",
+      "date_end": "2026-04-18",
+      "excerpt": "hello all, I have a hologram from 30 years ago which has mostly been stored away, wrapped up. My Dad used to display it now and then and its a very deep, as well as protruding trombone. I'm sure he just used a 12v light mounted on the roof to light it but I must be wrong, Ive tried numerous ways to see the image but can not. Hope you can help me understand how this artwork works, I can't ask Dad now - J.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-931273",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 931273,
+      "title": "Hello all,I configured my holography setup for interferometer mode to ",
+      "authors": [
+        "Oliver Barrett"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-18",
+      "date_end": "2026-04-18",
+      "excerpt": "Hello all,I configured my holography setup for interferometer mode to test for fringe stability, but I see no interference fringes at all. Could someone please assist me with what I’m doing wrong? As my attached diagram shows, I’m using a polarizing beamsplitter to split my Osram 532nm laser into reference and object beams, then recombining them at a second (plate glass) beamsplitter and then viewing the pattern on a flat viewing surface behind the latter beamsplitter. … See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-935640",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 935640,
+      "title": "Richard Bruck and Sy Rivers at the Holographic Studios. NY, NY., getti",
+      "authors": [
+        "Sam Moree"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-18",
+      "date_end": "2026-04-18",
+      "excerpt": "Richard Bruck and Sy Rivers at the Holographic Studios. NY, NY., getting ready for Richard's wonderful laser viewable art exhibition, Breathe In, Breathe Out, April 16th. SY was the curator. Come to the opening.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-947744",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 947744,
+      "title": "\"Stair Maze\". ~ 24 x 18\" Computer rendered Hologram by Jacques Desbien",
+      "authors": [
+        "M Melissa Crenshaw"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-18",
+      "date_end": "2026-04-18",
+      "excerpt": "\"Stair Maze\". 24 x 18\" Computer rendered Hologram by Jacques Desbiens. Holo Inc (chiholo.com)",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-950166",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 950166,
+      "title": "I really want to make very thin green holograms. And I’m trying to ens",
+      "authors": [
+        "Chase Warren"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-18",
+      "date_end": "2026-04-18",
+      "excerpt": "I really want to make very thin green holograms. And I’m trying to ensure the item apears like it’s floating? How do you achieve this? Where do I begin? Haha I know there is a lot of methods, so looking for a little direct pointing to help me along the way. I always liked the look of those old green holo images in toys.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-965491",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 965491,
+      "title": "Richard Bruck, in front of one of his laser viewable portraits at his ",
+      "authors": [
+        "Sam Moree"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-18",
+      "date_end": "2026-04-18",
+      "excerpt": "Richard Bruck, in front of one of his laser viewable portraits at his great opening, \" Breathe In, Breathe Out \", tonight at the Holographic Studios in Manhattan.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-993634",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 993634,
+      "title": "I thought I'd share some pictures of Ed Wesly's recent visit to my stu",
+      "authors": [
+        "Jason Arthur Sapan is with Eddie Wiercioch in Hawaii."
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-18",
+      "date_end": "2026-04-18",
+      "excerpt": "I thought I'd share some pictures of Ed Wesly's recent visit to my studio in Hawaii. Together, we diagnosed and repaired an electrical problem with my Sapphire laser. … See more",
+      "url": "",
       "has_attachments": false,
       "is_sticky": null,
       "is_locked": null
@@ -9735,6 +11649,28 @@
       "is_locked": null
     },
     {
+      "id": "forum-957862",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 957862,
+      "title": "When I had my gallery in the early 90's I bought 4 of the large Statio",
+      "authors": [
+        "Stephen Buddha Leafloor"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-11",
+      "date_end": "2026-04-11",
+      "excerpt": "When I had my gallery in the early 90's I bought 4 of the large Stations of the cross Holograms. Anyone remember who did these. They were 12x 16 bright red glass plates. They eventually faded with time which was a problem -but for about 10 years they were amazing. A fitting Easter hologram trivia question !",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
       "id": "forum-11488",
       "type": "forum-thread",
       "forum_id": 53,
@@ -9752,6 +11688,94 @@
       "date_end": "2026-04-06",
       "excerpt": "https://isdh2023.kr/ftp/ISDH2023-Proceeding.pdf PROCEEDINGS OF THE 12TH INTERNATIONAL SYMPOSIUM ON DISPLAY HOLOGRAPHY",
       "url": "https://holographyforum.org/viewtopic.php?t=11488",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-918768",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 918768,
+      "title": "Amazing! Do you plan to publish your recipes, processing and coating t",
+      "authors": [
+        "Dave Battin"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-04",
+      "date_end": "2026-04-04",
+      "excerpt": "Amazing! Do you plan to publish your recipes, processing and coating techniques on here/youtube?",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-930229",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 930229,
+      "title": "This is part of more than three decades of Rayvel.… See more",
+      "authors": [
+        "Rayvel"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-04",
+      "date_end": "2026-04-04",
+      "excerpt": "This is part of more than three decades of Rayvel.… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-944857",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 944857,
+      "title": "So think this , DCG processed as “wide band” ,now w movement between H",
+      "authors": [
+        "Dave Battin"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-04",
+      "date_end": "2026-04-04",
+      "excerpt": "So think this , DCG processed as “wide band” ,now w movement between H1 and H2 plates, this Creates fringes of Venus image (m… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-948419",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 948419,
+      "title": "Rayvel at night. Not a render. Not a simulation. A real space built fo",
+      "authors": [
+        "Rayvel"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-04-04",
+      "date_end": "2026-04-04",
+      "excerpt": "Rayvel at night. Not a render. Not a simulation. A real space built for real holography. Private visits are open ahead of our public launch this summer. Holography Optics Innovation Engineering dtmb",
+      "url": "",
       "has_attachments": false,
       "is_sticky": null,
       "is_locked": null
@@ -9800,6 +11824,50 @@
       "excerpt": "Here’s another proximity copy …",
       "url": "https://holographyforum.org/viewtopic.php?t=11486",
       "has_attachments": true,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-921442",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 921442,
+      "title": "For anyone watching, if you see a pop in color that bright in a 99% ba",
+      "authors": [
+        "Dave Battin"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-03-28",
+      "date_end": "2026-03-28",
+      "excerpt": "For anyone watching, if you see a pop in color that bright in a 99% bath you know it's going to be a good day",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-993921",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 993921,
+      "title": "I found this buried in the dirt while I was working in my garden. Does",
+      "authors": [
+        "Rosario Mercadante"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-03-28",
+      "date_end": "2026-03-28",
+      "excerpt": "I found this buried in the dirt while I was working in my garden. Does anybody have any information on this? ￼",
+      "url": "",
+      "has_attachments": false,
       "is_sticky": null,
       "is_locked": null
     },
@@ -9877,6 +11945,72 @@
       "is_locked": null
     },
     {
+      "id": "forum-925076",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 925076,
+      "title": "It's a big ask, but does anybody know where I can get bayfol pre lamin",
+      "authors": [
+        "Christian Bennett · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-03-21",
+      "date_end": "2026-03-21",
+      "excerpt": "It's a big ask, but does anybody know where I can get bayfol pre laminated onto glass please? Any help much appreciated!",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-989569",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 989569,
+      "title": "Perspective changes everything. This multi tier hologram reveals new l",
+      "authors": [
+        "Rayvel"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-03-21",
+      "date_end": "2026-03-21",
+      "excerpt": "Perspective changes everything. This multi tier hologram reveals new layers as you move around it, creating depth, motion, and discovery from every angle. Whether you approach it with scientific curiosity or simple wonder, the experience is the same. You have to see it in person. Private gallery visits at Rayvel are now available ahead of our public opening this summer. Schedule your visit at www.rayvel.com Rayvel Holography Hologram Photonics spacecoast",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-913470",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 913470,
+      "title": "OK that makes for sense as I mis-read that you referred to it as an H2",
+      "authors": [
+        "Newbie Holo"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-03-07",
+      "date_end": "2026-03-07",
+      "excerpt": "OK that makes for sense as I mis-read that you referred to it as an H2. Good old Denisyuk process, so realistic, no H1 apertur… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
       "id": "forum-11477",
       "type": "forum-thread",
       "forum_id": 5,
@@ -9894,6 +12028,226 @@
       "date_end": "2026-03-02",
       "excerpt": "We have a Lucy in a Tin Hat hologram that has been sitting in the dark for about a year now. It's finally time to light it and I want to be sure I do it correctly. I was planning on using a single mono point spotlight on our ceiling and aim it at the hologram at approximately 45 degrees. I've gathered that a 75w equivalent MR16 bulb with a GU10 base and a beam angle of 15-20 degrees would be ideal. But as I'm searching for fixtures and bulbs, I'm seeing all kinds of variables and don't want to…",
       "url": "https://holographyforum.org/viewtopic.php?t=11477",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-938803",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 938803,
+      "title": "You can also simply sandwich the PP film in between two plates of glas",
+      "authors": [
+        "Christian Bennett · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-02-28",
+      "date_end": "2026-02-28",
+      "excerpt": "You can also simply sandwich the PP film in between two plates of glass and expose, and apply later in the light !",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-947270",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 947270,
+      "title": "Today's the day. The Rayvel Ribbon Cutting Celebration & Holographic A",
+      "authors": [
+        "Rayvel"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-02-28",
+      "date_end": "2026-02-28",
+      "excerpt": "Today's the day. The Rayvel Ribbon Cutting Celebration & Holographic Arts & Music Festival is here. Live music. Holographic experiences. Laser shows. Community energy all day long. Big Bad Voodoo Daddy. Kasim Sulton. Sonic Crusaders. Dan Lawson. Mark Sganga, Melanie Murray. Jeff Caldwell. And more. 9 AM-11 PM 404 E. New Haven Ave. Melbourne, FL 32901 Free. All-ages. Come for an hour or stay all day. See you at RRCC. — EVENT PARKING INFO Rayvel Ribbon Cutting Ceremony attendees must park only in…",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-952107",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 952107,
+      "title": "Got to see some wonderful new and vintage holograms at Rayvel this wee",
+      "authors": [
+        "Mitch K Downey · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-02-28",
+      "date_end": "2026-02-28",
+      "excerpt": "Got to see some wonderful new and vintage holograms at Rayvel this week!",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-971178",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 971178,
+      "title": "Echoing Bob Hess , Joe pulled out all the stops and put on an exceptio",
+      "authors": [
+        "Peter Scheir"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-02-28",
+      "date_end": "2026-02-28",
+      "excerpt": "Echoing Bob Hess , Joe pulled out all the stops and put on an exceptional event at the Rayvel ribbon cutting ceremony yesterday. Here are too many pics and videos, to a… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-994016",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 994016,
+      "title": "How many layers do you peel off Bayfol film? I am having conflicting a",
+      "authors": [
+        "Christian Bennett · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-02-28",
+      "date_end": "2026-02-28",
+      "excerpt": "How many layers do you peel off Bayfol film? I am having conflicting answers in my research. Any help appreciated.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-979825",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 979825,
+      "title": "I assume this is the very first announcement of Leith & Upatniks inven",
+      "authors": [
+        "Matthias Soellner"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-02-21",
+      "date_end": "2026-02-21",
+      "excerpt": "I assume this is the very first announcement of Leith & Upatniks invention in electronics magazine December 6 1963 , are there any known publications which are dated earlier ?",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-980986",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 980986,
+      "title": "Hi all,I haven’t ever dabbled in holography, but after taking a tour a",
+      "authors": [
+        "Sam Platten · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-02-21",
+      "date_end": "2026-02-21",
+      "excerpt": "Hi all,I haven’t ever dabbled in holography, but after taking a tour at Bob’s studio/museum a while back, I’ve wanted to work with the medium. I am a multidisciplinary artist myself and would like to incorporate it into an series of works. Is there anyone who would be interested in assisting me with this?",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-995959",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 995959,
+      "title": "Hi all, I haven’t ever dabbled in holography, but after taking a tour ",
+      "authors": [
+        "Sam Platten · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-02-21",
+      "date_end": "2026-02-21",
+      "excerpt": "Hi all, I haven’t ever dabbled in holography, but after taking a tour at Bob’s studio/museum a while back, I’ve wanted to work with the medium. I am a multidisciplinary artist myself and would like to incorporate it into an series of works. Is there anyone who would be interested in assisting me with this?",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-923558",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 923558,
+      "title": "Photographic capture of a hologram sample. Subject: Earth. This is jus",
+      "authors": [
+        "Rayvel"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-02-14",
+      "date_end": "2026-02-14",
+      "excerpt": "Photographic capture of a hologram sample. Subject: Earth. This is just a sample image but there is so much more. We will be showing museum holograms publicly at the Rayvel Ribbon Cutting Ceremony and Holographic Arts & Music Festival on February 24 in Melbourne, Florida. Free, open to the public and an all-ages event all day.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-927603",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 927603,
+      "title": "HII have a hologram i bought in early 1980's, been in storage since 19",
+      "authors": [
+        "Terry Barnes"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-02-14",
+      "date_end": "2026-02-14",
+      "excerpt": "HII have a hologram i bought in early 1980's, been in storage since 1986, just got it out and its as clear today as it was when bought, looking for some info on it if anyone has any, bought from HMV Oxford Street London, whats it worth ??? hologram is 8x10\" so quite big. below is a link to a vid of it as it shows it off so much better than a photo.Thanks in advance for any help.… See more",
+      "url": "",
       "has_attachments": false,
       "is_sticky": null,
       "is_locked": null
@@ -9939,6 +12293,28 @@
       "date_end": "2026-03-26",
       "excerpt": "Hello! My first try DSG. 457 nm, 35 mkJ/cm2 energy. Why do I get green areas instead of a blue hologram? Is it due to insufficient exposure? But if I add more energy, the hologram is no longer bright. Only green diod Only blue diod",
       "url": "https://holographyforum.org/viewtopic.php?t=11475",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-919322",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 919322,
+      "title": "Digital stereogram printer is up and running . This is 70 exposures !",
+      "authors": [
+        "Dave Battin"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-02-07",
+      "date_end": "2026-02-07",
+      "excerpt": "Digital stereogram printer is up and running . This is 70 exposures !",
+      "url": "",
       "has_attachments": false,
       "is_sticky": null,
       "is_locked": null
@@ -9993,6 +12369,50 @@
       "is_locked": null
     },
     {
+      "id": "forum-916126",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 916126,
+      "title": "With all that is going on in the world I can’t get PFG-01, PFG-03M red",
+      "authors": [
+        "Jerad Spencer"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-01-24",
+      "date_end": "2026-01-24",
+      "excerpt": "With all that is going on in the world I can’t get PFG-01, PFG-03M red sensitive plates from the supplier in the United States any more. Anyone have a good source in the USA?",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-922225",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 922225,
+      "title": "I'm setting up a studio/lab in the UK, does anyone know where I can ge",
+      "authors": [
+        "Pearl V John"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-01-24",
+      "date_end": "2026-01-24",
+      "excerpt": "I'm setting up a studio/lab in the UK, does anyone know where I can get a second-hand vibration isolation table with active legs, 1m x 2m? (There's nothing on?ebay atm!). Ta.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
       "id": "forum-11471",
       "type": "forum-thread",
       "forum_id": 6,
@@ -10042,6 +12462,28 @@
       "is_locked": null
     },
     {
+      "id": "forum-994052",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 994052,
+      "title": "A true optical hologram captured in physical space. Engineered depth, ",
+      "authors": [
+        "Rayvel"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2026-01-17",
+      "date_end": "2026-01-17",
+      "excerpt": "A true optical hologram captured in physical space. Engineered depth, parallax, and light interaction define the difference between real holography and digital illusion. Rayvel Photonics Holography OpticalEngineering",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
       "id": "forum-11469",
       "type": "forum-thread",
       "forum_id": 6,
@@ -10062,6 +12504,182 @@
       "excerpt": "Can an achromat hologram (full aperture transfer method) be made using photoresist as the emulsion instead of DCG?",
       "url": "https://holographyforum.org/viewtopic.php?t=11469",
       "has_attachments": true,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-900934",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 900934,
+      "title": "Merry Christmas! We celebrated by making Holographic Chocolate! And it",
+      "authors": [
+        "Jennifer Lehman"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-12-27",
+      "date_end": "2025-12-27",
+      "excerpt": "Merry Christmas! We celebrated by making Holographic Chocolate! And it's Ghirardelli delicious! Mmmm",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-915646",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 915646,
+      "title": "Bob, can you email it to me? My eyes are not so good anymore, and I’d ",
+      "authors": [
+        "Bob Hess"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-12-27",
+      "date_end": "2025-12-27",
+      "excerpt": "Bob, can you email it to me? My eyes are not so good anymore, and I’d like to print it out and read it more clearly. If anyone… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-949995",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 949995,
+      "title": "Here are some of the authors in this interesting Practical Holography ",
+      "authors": [
+        "Bob Hess"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-12-27",
+      "date_end": "2025-12-27",
+      "excerpt": "Here are some of the authors in this interesting Practical Holography Proceedings, well-known artists and scientists: Hiroshi … See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-988116",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 988116,
+      "title": "Hello, good morning, My name is Dave, and I'm from Spain. I've been fo",
+      "authors": [
+        "Anonymous participant"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-12-27",
+      "date_end": "2025-12-27",
+      "excerpt": "Hello, good morning, My name is Dave, and I'm from Spain. I've been following this group for a while but haven't posted until today. Some time ago, I came across a batch of holograms by chance and became quite interested in them. I currently have a good collection of photopolymer holograms, embossed holographic stickers, glass prints, pendants, keychains, etc. I already know the creator and the story behind many of them, but there are some for which I haven't been able to f… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-999407",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 999407,
+      "title": "Hello, good afternoon.I'm Dave. I've attached some more pictures of ho",
+      "authors": [
+        "Dave Candelstick"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-12-27",
+      "date_end": "2025-12-27",
+      "excerpt": "Hello, good afternoon.I'm Dave. I've attached some more pictures of holograms, pendants, bookmarks, and stickers.Best regards and Merry Christmas to everyone!",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-968406",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 968406,
+      "title": "Holograms & HoloLamp Lights, 20% industry discount for the holidays. U",
+      "authors": [
+        "Peter Scheir"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-12-20",
+      "date_end": "2025-12-20",
+      "excerpt": "Holograms & HoloLamp Lights, 20% industry discount for the holidays. Use coupon code: HOLODAZE https://HOLOGRAMPLACE.COM FREE RECHARGABLE HAND HELD LED ILLUMINATOR WITH EVERY ORDER! (good through January 30th 2026) Contact me via PM for international shipments.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-945174",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 945174,
+      "title": "Very nice! I love that you are extending the virtual scene beyond the ",
+      "authors": [
+        "Alex Chan"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-12-13",
+      "date_end": "2025-12-13",
+      "excerpt": "Very nice! I love that you are extending the virtual scene beyond the frame as well. Great colour work too.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-966301",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 966301,
+      "title": "It’s better to have a bright background. But still having issues. Does",
+      "authors": [
+        "Bastian Schmelzer"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-12-13",
+      "date_end": "2025-12-13",
+      "excerpt": "It’s better to have a bright background. But still having issues. Does anyone know a cheap but good driver board for a PL520 diode? Just need 5mW to 10mW output power.",
+      "url": "",
+      "has_attachments": false,
       "is_sticky": null,
       "is_locked": null
     },
@@ -10111,6 +12729,94 @@
       "is_locked": null
     },
     {
+      "id": "forum-948011",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 948011,
+      "title": "Cool but that is the past.....go visit Sy, show some Holograms?",
+      "authors": [
+        "Abe Rezny"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-12-06",
+      "date_end": "2025-12-06",
+      "excerpt": "Cool but that is the past.....go visit Sy, show some Holograms?",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-959952",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 959952,
+      "title": "My DIY spin coater with Arduino code, I can supply the 3d design files",
+      "authors": [
+        "Christian Bennett · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-12-06",
+      "date_end": "2025-12-06",
+      "excerpt": "My DIY spin coater with Arduino code, I can supply the 3d design files and code. I couldn't get the dichromate in the u.k so I have resorted to bayfol now. This uses on… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-969043",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 969043,
+      "title": "What you opinion about the fact that holography, which was so trendy d",
+      "authors": [
+        "Alessandro Corrias"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-12-06",
+      "date_end": "2025-12-06",
+      "excerpt": "What you opinion about the fact that holography, which was so trendy during the '80 , has disappeared from mass production. No more holo museums, no more stickers, no more low cost holograms. It seems the same situation of 3d TV or 3d movies.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-999168",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 999168,
+      "title": "Hello Folks,let me do simple survey for new Geola product. Would anyon",
+      "authors": [
+        "Ramunas Bakanas"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-12-06",
+      "date_end": "2025-12-06",
+      "excerpt": "Hello Folks,let me do simple survey for new Geola product. Would anyone be interested using photopolymer coated glass plates (industrially laminated) ? Please indicate sizes, quantities and other needs in comments. Thank you in advance.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
       "id": "forum-11464",
       "type": "forum-thread",
       "forum_id": 5,
@@ -10154,6 +12860,248 @@
       "date_end": "2025-12-07",
       "excerpt": "I’ve read many different accounts. Some say you have to emboss the PET or BOPP film first, then metalize it. Some say you can directly emboss on pre-metalized PET or BOPP film.",
       "url": "https://holographyforum.org/viewtopic.php?t=11463",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-956549",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 956549,
+      "title": "Blue and Green \"Black\" Friday Sale! This weekend! Today is \"black Frid",
+      "authors": [
+        "Phil Bergeron"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-11-29",
+      "date_end": "2025-11-29",
+      "excerpt": "Blue and Green \"Black\" Friday Sale! This weekend! Today is \"black Friday\" so people are ready to buy, right? OBIS 532 System, $250 off. 105 mW with 36 hours, a $9K laser new. $2K Sapphire 488-100 System, Newport laser mount, boxed controller. New DC supply. Healthy diode and SLM $200 off, $1,650… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-906980",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 906980,
+      "title": "I’ve got a busy week ahead, today I’ve prepped about 25 hologram penda",
+      "authors": [
+        "Josh Dellay"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-11-28",
+      "date_end": "2025-11-28",
+      "excerpt": "I’ve got a busy week ahead, today I’ve prepped about 25 hologram pendants to rough shape that will be beveled and wet polished to finish.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-908749",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 908749,
+      "title": "The past week I’ve been making more jewelry holograms. These pendants ",
+      "authors": [
+        "Josh Dellay"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-11-28",
+      "date_end": "2025-11-28",
+      "excerpt": "The past week I’ve been making more jewelry holograms. These pendants are a big hit with my social media audience. I’m working on some experiments to incorporate dichroic glass, laser engraving, and other techniques to add further details and personalization.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-915184",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 915184,
+      "title": "Coherent OBIS 532 laser for sale with low hours! OPSL laser OBIS LS se",
+      "authors": [
+        "Phil Bergeron"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-11-28",
+      "date_end": "2025-11-28",
+      "excerpt": "Coherent OBIS 532 laser for sale with low hours! OPSL laser OBIS LS set at105 mW measured output or more. Tested SLM after warming up over many power cycles. Timer is 37 hours use, around $10K new. New, flat heat sink and OBIS supply, manual and software. Free USA shipping. Phil and Sam @ Sam's Laser FAQ",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-929819",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 929819,
+      "title": "I need to refine my process but I am so happy with my third hologram, ",
+      "authors": [
+        "Christian Bennett · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-11-28",
+      "date_end": "2025-11-28",
+      "excerpt": "I need to refine my process but I am so happy with my third hologram, I can only improve",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-943537",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 943537,
+      "title": "v9wkqh9vfeRrcLTy0Se6IRCheFPtgV5VWUkkOqaWz9URpTnRuznTYAXyD2bFXTwLyTG",
+      "authors": [
+        "Abe Rezny"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-11-28",
+      "date_end": "2025-11-28",
+      "excerpt": "v9wkqh9vfeRrcLTy0Se6IRCheFPtgV5VWUkkOqaWz9URpTnRuznTYAXyD2bFXTwLyTG",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-952652",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 952652,
+      "title": "I too miss Triple Take. Its been 8 years and my heart still hurts like",
+      "authors": [
+        "Colin Kaminski"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-11-28",
+      "date_end": "2025-11-28",
+      "excerpt": "I too miss Triple Take. Its been 8 years and my heart still hurts like it was yesterday. But its good to see youre still in it… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-957365",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 957365,
+      "title": "Hey there - I purchased the bayfol hx200 and a clever red laser and ma",
+      "authors": [
+        "Rebecca Johnson"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-11-28",
+      "date_end": "2025-11-28",
+      "excerpt": "Hey there - I purchased the bayfol hx200 and a clever red laser and managed a red smudge. yey! Then turned to the litiholo set to better debug my setup.. With litiholo kit I have managed a rainbow shimmer... hurray! So I need help... I am seriously unsure which side of the plate is the side to be exposed? How can I be sure I am exposing the right side? I open it up under darklight, is it possible to \"feel\" the right side? Does anyone … See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-958944",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 958944,
+      "title": "Hello. I have always been intrigued and amazed with holography. Ever s",
+      "authors": [
+        "Dave Jozaitis"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-11-28",
+      "date_end": "2025-11-28",
+      "excerpt": "Hello. I have always been intrigued and amazed with holography. Ever since I first saw the amazing collection at the Museum of Holography in Chicago many years ago. I’m a beginner and looking to learn. At this point, I’m assuming the Litiholo kit would be the best for beginners? If there are any better options (even purchasing better equipment), please let me know. I’d love any suggestions or input. Or tips with the Litiholo kit if th… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-976581",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 976581,
+      "title": "I made it! I used the litiholo kit but thanks to this group, i set it ",
+      "authors": [
+        "Rebecca Johnson"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-11-28",
+      "date_end": "2025-11-28",
+      "excerpt": "I made it! I used the litiholo kit but thanks to this group, i set it up differently. I shine the led directly at the glass plate (which way it faces is irrelevant) and pressed the jewel right up behind it. tweaked and finetuned the positioning of the laser beam like mad and then finally exposed it for 2,5mins and held it into sunlight directly after. It worked!! Question 1: Can i have the plate just lying around in the room etc or will it lose the image if it isnt hidden awa… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-995110",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 995110,
+      "title": "The dates for the 2026 International Symposium on Display Holography a",
+      "authors": [
+        "Eddie Wiercioch"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "2025-11-28",
+      "date_end": "2025-11-28",
+      "excerpt": "The dates for the 2026 International Symposium on Display Holography at Lake Forest College have been confirmed to be Monday, June 22nd through Friday June 27th. Everyone who registers gets a 15 minute time slot to make their presentation in a classroom or to describe their works in a Salon Talk in the Pop-Up Hologram Gallery. If you don’t have a prepared talk to give in your slot, you can ask questions of all the other enthusiasts in the audience who should be able to solv… See more",
+      "url": "",
       "has_attachments": false,
       "is_sticky": null,
       "is_locked": null
@@ -94458,6 +97406,908 @@
       "date_end": "2004-06-09",
       "excerpt": "Here is a hologram from my site: This is a 4x5\" dichromated geletin reflection H2 hologram that Dinesh, Joy and I made at their lab in San Diego. Here is a link to their work: http://www.tripletake.com. I helped a little but really the sucess of this image was the result of their skills which they were very generous about teaching me.",
       "url": "https://holographyforum.org/viewtopic.php?t=1086",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-901973",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 901973,
+      "title": "Four angles of view on the hologram \"Four states of Matter\" (solid, li",
+      "authors": [
+        "Jacques Desbiens"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Four angles of view on the hologram \"Four states of Matter\" (solid, liquid, gas & plasma), Synthetic Hologram, 2017, 80cm X 60cm.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-907493",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 907493,
+      "title": "STYvIkvr0bVHkS93ZK0Ca6kNzrWyUZJR76A17Qsfzq5DqBS3PBnygh1WlqKyoY8",
+      "authors": [
+        "Holografie Wolfgang Ploenes"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "STYvIkvr0bVHkS93ZK0Ca6kNzrWyUZJR76A17Qsfzq5DqBS3PBnygh1WlqKyoY8",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-907942",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 907942,
+      "title": "Here's a recap of events at ISDH 2026: https://isdh2026.org",
+      "authors": [
+        "Eddie Wiercioch"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Here's a recap of events at ISDH 2026: https://isdh2026.org",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-908967",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 908967,
+      "title": "Bill Molteni working on multiplex printer update NY circa 1974 hologra",
+      "authors": [
+        "Abe Rezny"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Bill Molteni working on multiplex printer update NY circa 1974 holographic film co…",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-914390",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 914390,
+      "title": "An unforgettable 10/10 experience with Rob Taylor at Forth Dimension H",
+      "authors": [
+        "Josh Dellay"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "An unforgettable 10/10 experience with Rob Taylor at Forth Dimension Holographics in Nashville, Indiana. What an amazing workshop, thanks to Rob for sharing his tips and tricks of the trade and for the hospitality at his home and studio while we visited. We had so much fun as a group and learned all about the pulse holography workflow using the Geola GP2J pulse laser system. Everyone left with a custom 14x17 transmission portrait hologram and a smaller group hologram. This w… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-914731",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 914731,
+      "title": "When this happens, it's usually because the owner only shared it with ",
+      "authors": [
+        "Eric Kirsten"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-915578",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 915578,
+      "title": "be still my beating heart (volume phase);this is a single 50um square ",
+      "authors": [
+        "Matthew Willis"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "be still my beating heart (volume phase);this is a single 50um square hogel of a simulated volume phase hologram, as notice the tilted bragg planes as the animation sweeps through one full wavelength. the simulation use a 45degree reference wave (horizontal bragg planes), this might be useful in demonstrating the varying intensity interference causes through the depth of the holograms recording media as shown here is the intensity at each depth.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-921051",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 921051,
+      "title": "Over the past year, these companies have demonstrated proof-of-concept",
+      "authors": [
+        "Joseph Burns"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Over the past year, these companies have demonstrated proof-of-concept units to leading automakers in Europe, North America, and China.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-923478",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 923478,
+      "title": "Hello everyone, I had to take a short break from holography for a Lipp",
+      "authors": [
+        "Newbie Holo"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Hello everyone, I had to take a short break from holography for a Lippmann project (here are a few examples on u04 plates). I'll be back soon with new holograms, I hope!",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-926209",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 926209,
+      "title": "Southwood’s putting the lab online. The Southwood Holographics Educati",
+      "authors": [
+        "Dave Battin"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Southwood’s putting the lab online. The Southwood Holographics Education Resource Center is coming soon — a place for holography education, resources, support and community, built by master holographers, practicing artists, and researchers. We’ll be opening with two inaugural course offerings (details soon), plus free TECH Tips and resources along the way. Join the waitlist for first access when enrollment opens, and sign up to receive free TECH Tips — links in bio!",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-926689",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 926689,
+      "title": "It’s not often one finds an article on holography in a glossy art maga",
+      "authors": [
+        "Eddie Wiercioch"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "It’s not often one finds an article on holography in a glossy art magazine, but here is one on our own Augie Muth! If it’s sold out at your newsstand, you can always peruse the issue on-line at https://trendmagazineglobal.com/digital-trend-2025/ For a sample of what works Augie presented at ISDH 2025, check out https://isdh2025.org/.../more-contemporary-holography..., and if luck is with us we can all see more of his work in person at … See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-928985",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 928985,
+      "title": "Hi all, I haven’t ever dabbled in holography, but after taking a tour ",
+      "authors": [
+        "Sam Platten"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Hi all, I haven’t ever dabbled in holography, but after taking a tour at Bob’s studio/museum a while back, I’ve wanted to work with the medium. I am a multidisciplinary artist myself and would like to incorporate it into an series of works. Is there anyone who would be interested in assisting me with this?",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-935300",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 935300,
+      "title": "Museum of Holography Verified accountAccounts with a verified badge ha",
+      "authors": [
+        "Museum of Holography Verified accountAccounts with a verifie"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Museum of Holography Verified accountAccounts with a verified badge have been authenticated and can be Meta Verified subscribers or notable persons or brands.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-935460",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 935460,
+      "title": "Hello folks! I collect hologram stickers. These are my favorite two in",
+      "authors": [
+        "Amanda Kimberly"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Hello folks! I collect hologram stickers. These are my favorite two in my collection and would really love to find some more, either duplicates or similar ones. I'm looking for any type of hologram sticker (embossed, photopolymer, whatever) that leans on the creepy side. If you have any you'd be willing to part with, let me know!",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-938598",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 938598,
+      "title": "More items to make your mouth water! https://isdh2026.org",
+      "authors": [
+        "Eddie Wiercioch"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "More items to make your mouth water! https://isdh2026.org",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-938915",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 938915,
+      "title": "The final result of yesterday testing #lightartist #lightart #hologram",
+      "authors": [
+        "Holografie Wolfgang Ploenes"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "The final result of yesterday testing lightartist lightart hologram 3d holography laser exhibition krefeldkannwas laserphotography electric fun hobby",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-946284",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 946284,
+      "title": "FyjFO2lEbhTcwTpABuaUNLoUjzTWG5cgVtlpmjnkG9JMzugjRL20aefpvfD",
+      "authors": [
+        "Christian Bennett · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "FyjFO2lEbhTcwTpABuaUNLoUjzTWG5cgVtlpmjnkG9JMzugjRL20aefpvfD",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-947743",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 947743,
+      "title": "The schedule for the 2026 International Symposium on Display Holograph",
+      "authors": [
+        "Eddie Wiercioch"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "The schedule for the 2026 International Symposium on Display Holography at Lake Forest College has some interesting events! Check out the details at https://isdh2026.org",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-950432",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 950432,
+      "title": "Remembering the Late Ron Mowrey this Morning.I originally met Ron Mowr",
+      "authors": [
+        "Mark Osterman · Follow"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Remembering the Late Ron Mowrey this Morning.I originally met Ron Mowrey in the cafe at George Eastman Museum in 2003. I was an old art student working on recreating g… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-954086",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 954086,
+      "title": "Latest Blogs from ISDH 2026 announce some of the fun and games to be h",
+      "authors": [
+        "Eddie Wiercioch"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Latest Blogs from ISDH 2026 announce some of the fun and games to be had by all attendess!…",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-955924",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 955924,
+      "title": "Once upon a time on Mercer off Canal Street. Rosemary \"Posy\" Jackson d",
+      "authors": [
+        "Mark Diamond"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Once upon a time on Mercer off Canal Street. Rosemary \"Posy\" Jackson director co-founder of the Museum of Holography , Reuben Nunez, Richard Davis in the war room.… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-956318",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 956318,
+      "title": "MIT Takes First LitiHolo 3D Hologram PrinterBy LitiHolo / March 31, 20",
+      "authors": [
+        "Conte Allesandro Basilico"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "MIT Takes First LitiHolo 3D Hologram PrinterBy LitiHolo / March 31, 2026 View this post on Instagram A post shared by Litiholo (@litiholo) We’re excited to be shipping out our first 3D Hologram Printer to MIT CSAIL! This Instagram post gives you a little “behind the scenes” view of getting the...",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-958753",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 958753,
+      "title": "When this happens, it's usually because the owner only shared it with ",
+      "authors": [
+        "Guillermo Federico Heinze"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-963402",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 963402,
+      "title": "The Geola G2J is alive once again, after just over 1 year of research,",
+      "authors": [
+        "Josh Dellay"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "The Geola G2J is alive once again, after just over 1 year of research, reverse engineering, electronics repair and optical realignment I am proud to say I accomplished my goal of completely repairing this laser back into an operational state. This is one of three laser in this USA of this caliber made for large format pulse holography work. The other two are owned by the one and only Rob Taylor at Forth Dimension Holographics. I want to thank Erik Werstler for the added mo… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-964074",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 964074,
+      "title": "When it comes to beam expanders, is it better to use an objective lens",
+      "authors": [
+        "Daniel Parrott"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "When it comes to beam expanders, is it better to use an objective lens (such as 40x) or a parabolic mirror? I am planning to work with larger plates (8x10\" or similar).",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-964136",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 964136,
+      "title": "You’ve seen these before. Backstage. On tour. Around the people who ma",
+      "authors": [
+        "Rayvel"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "You’ve seen these before. Backstage. On tour. Around the people who make it all happen. But these are not just passes. Holographic authentication helps ensure the right people are in the right place. Serious productions treat access the same way. Rayvel® Holographics Image is Everything® Call (321) 204-1000 info@rayvel.com Holography AccessControl MusicIndustry",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-967050",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 967050,
+      "title": "Scrolled past this oldie but goodie. Video was from December 2015. Hol",
+      "authors": [
+        "Pete Rogina"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Scrolled past this oldie but goodie. Video was from December 2015. Hologram was from significantly before then. I’m guessing early to mid 90s.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-969501",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 969501,
+      "title": "See Gravity Collapse at ISDH 2025! And live to tell about it! Rob Hock",
+      "authors": [
+        "Eddie Wiercioch"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "See Gravity Collapse at ISDH 2025! And live to tell about it! Rob Hocking of the University of British Columbia will be making his presentation on Visualizing Black Holes and Gravitational Collapse with Digital Holography at the 2025 International Symposium on Display Holography, and displaying that hologram along with others of his origination! Go to…",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-970650",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 970650,
+      "title": "This country living kitchen pantry is the portal to one of the most im",
+      "authors": [
+        "Eddie Wiercioch"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "This country living kitchen pantry is the portal to one of the most impressive holography labs in the country, that of Forth Dimension Holographics in Nashville, not Tennessee, but Indiana, Rob Taylor, Sole Proprietor. B...",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-972261",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 972261,
+      "title": "I was missing posts before I realised that the Line above the first po",
+      "authors": [
+        "Steve Slater"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "I was missing posts before I realised that the Line above the first post said: “Most Relevant”. Now I always change it to: “Recent Activity” or “New Posts” Alexa Plus says that does not have a way to change that default, I do it every time.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-973071",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 973071,
+      "title": "If you're going to the ISDH next week make sure to bring your A game! ",
+      "authors": [
+        "Jeffrey Weil"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "If you're going to the ISDH next week make sure to bring your A game! During one of the dinners there will be a raffle for this Spatial Filter. It includes the pinhole and a 20x lens! To enter the raffle you must entertain the group in any fashion you'd like. Sing a song, tell a joke, etc... Anything you can do will be appreciated. This is not to be judged in anyway whatsoever. It's all just about having some fun while we're all together. This is not a talent contest. Everyone that enters has…",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-976696",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 976696,
+      "title": "Back in the day. Not long out of art school. I remember we built the m",
+      "authors": [
+        "Chris Levine"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Back in the day. Not long out of art school. I remember we built the model with exaggerated perspective to enhance the perception of depth. It was made at Loughborough … See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-981421",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 981421,
+      "title": "Being at the Home + Studio of E. Wesly & Sons (and it had been awhile)",
+      "authors": [
+        "Holo Inc."
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Being at the Home + Studio of E. Wesly & Sons (and it had been awhile) reminds me that holography is more than art and technology...it's FUN!!! Great inspiration for th… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-988204",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 988204,
+      "title": "Hello World! Big milestone for us in a couple of weeks...come say hi t",
+      "authors": [
+        "Jon Seymour"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Hello World! Big milestone for us in a couple of weeks...come say hi to M Melissa Crenshaw and myself in the beautiful West Loop of Chicago if you are nearby! — with M Melissa Crenshaw.",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-988249",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 988249,
+      "title": "here is a visualisation 2-step image transformation for digital hologr",
+      "authors": [
+        "Matthew Willis"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "here is a visualisation 2-step image transformation for digital holography, you can see the sampled perspective view grid in the top right, below on the left is step 1. processing the columns, to the right is step 2. processing the rows. this may be useful for anyone wanting to generate their own digital holograms using this classical approach. The technique is detailed further in the text Ultra-realistic Imaging by David Brotherton and Hans Bjelkhagen ISBN 9781439827994",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-990368",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 990368,
+      "title": "Working on some H3 contact copies from this beautiful pulse hologram b",
+      "authors": [
+        "Josh Dellay"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Working on some H3 contact copies from this beautiful pulse hologram by Ron Olson. The results need some serious improvement but this was the best from my session tonight. My goal was to get setup this week so I can run a series of these into DCG over the next few weeks. Original H1 transmission master on silver, the H2 image plane reflection master on Photopolymer and my H3 contact copy in DCG. The whole material rainbow for this one. The film plates I used were less … See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-992212",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 992212,
+      "title": "A quiet little moment under the full moon. Our new holographic piece c",
+      "authors": [
+        "Ferruccio Fabbri"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "A quiet little moment under the full moon. Our new holographic piece captures a rabbit gazing up at the moon — soft, dreamy, and full of wonder. Turn it in the light, and watch the scene come alive. ggsciencelab Holography Rabbit Moon FullMoon",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-995775",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 995775,
+      "title": "ID Help: Graham Saxby’s \"Practical Holography\" (1st Ed, 2nd Print) – J",
+      "authors": [
+        "Kirra-Leigh Williams"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "ID Help: Graham Saxby’s \"Practical Holography\" (1st Ed, 2nd Print) – Jabberwocky Cover Variant?… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-995832",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 995832,
+      "title": "the video clearly demonstrates a slice along the depth of a volume gra",
+      "authors": [
+        "Matthew Willis"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "the video clearly demonstrates a slice along the depth of a volume grating, this can be useful for demonstrating volume bragg gratings created in holography since the bright area's represent the electric field magnitude of the complex wave superposition between reference and object (point source) where latent image or photo-ionisation occurs within the recording media",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-996606",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 996606,
+      "title": "Hi all, wanted to introduce myself: I’m Sy, a student of Jason Sapan a",
+      "authors": [
+        "Sy Rivers"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "Hi all, wanted to introduce myself: I’m Sy, a student of Jason Sapan aka Dr. Laser and the current owner of Holographic Studios NYC. I have a permanent gallery space in the East Village which I encourage you all to visit and an (in progress) laboratory which is available for classes and tours. I’m looking forward to connecting with you all, especially coming off the high of ISDH! Website: https://www.holostudios.nyc/ Instagram: @holo.nyc… See more",
+      "url": "",
+      "has_attachments": false,
+      "is_sticky": null,
+      "is_locked": null
+    },
+    {
+      "id": "forum-996882",
+      "type": "forum-thread",
+      "forum_id": "FB",
+      "forum": "FB",
+      "forum_full": "Facebook Holography Forum",
+      "category": "other",
+      "topic_id": 996882,
+      "title": "After 18 years I finally have you in my hands again, magical like the ",
+      "authors": [
+        "Esmeralda Valdez"
+      ],
+      "post_count": 1,
+      "views": 0,
+      "date_start": "",
+      "date_end": "",
+      "excerpt": "After 18 years I finally have you in my hands again, magical like the last time i saw you",
+      "url": "",
       "has_attachments": false,
       "is_sticky": null,
       "is_locked": null

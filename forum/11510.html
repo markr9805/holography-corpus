@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spectrally sensitized ferric gelatin (FEG) — Holography Forum</title>
+    <style>
+:root {
+    --bg-primary: #0d1117;
+    --bg-secondary: #161b22;
+    --bg-tertiary: #21262d;
+    --border: #30363d;
+    --text-primary: #f0f6fc;
+    --text-secondary: #c9d1d9;
+    --text-muted: #8b949e;
+    --accent: #58a6ff;
+    --accent-hover: #79c0ff;
+    --accent-dim: #1f6feb;
+    --success: #3fb950;
+    --warning: #d29922;
+    --danger: #f85149;
+    --tier1: #58a6ff;
+    --tier2: #3fb950;
+    --tier3: #d29922;
+    --tier4: #8b949e;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    background: var(--bg-primary);
+    color: var(--text-secondary);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--accent-hover); text-decoration: underline; }
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.2em;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.logo span { color: var(--accent); }
+
+nav { display: flex; gap: 24px; }
+
+nav a {
+    color: var(--text-muted);
+    font-size: 0.9em;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav a:hover { color: var(--accent); text-decoration: none; }
+
+main { padding: 32px 0; }
+
+h1 { color: var(--text-primary); font-size: 2em; margin-bottom: 16px; }
+h2 { color: var(--text-primary); font-size: 1.5em; margin: 32px 0 16px; }
+h3 { color: var(--text-primary); font-size: 1.2em; margin: 24px 0 12px; }
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.stat-card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+}
+
+.stat-value { font-size: 2em; color: var(--accent); font-weight: 700; }
+.stat-label { color: var(--text-muted); font-size: 0.85em; margin-top: 4px; }
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 20px;
+    margin: 24px 0;
+}
+
+.card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    transition: border-color 0.2s;
+}
+
+.card:hover { border-color: var(--accent); }
+
+.card h3 {
+    color: var(--text-primary);
+    font-size: 1em;
+    margin: 0 0 8px 0;
+    line-height: 1.4;
+}
+
+.card-meta {
+    color: var(--text-muted);
+    font-size: 0.8em;
+    margin-bottom: 8px;
+}
+.off-topic-note {
+    background: #1a1a2e;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+    color: #aaa;
+    font-size: 0.9rem;
+}
+.off-topic-note a {
+    color: #00d4ff;
+}
+.relevance-filter {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+.filter-btn {
+    padding: 0.4rem 1rem;
+    border: 1px solid #333;
+    border-radius: 20px;
+    background: #1a1a2e;
+    color: #ccc;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.2s;
+}
+.filter-btn:hover {
+    border-color: #00d4ff;
+    color: #00d4ff;
+}
+.filter-btn.active {
+    background: #00d4ff;
+    color: #000;
+    border-color: #00d4ff;
+}
+
+.card-excerpt {
+    color: var(--text-secondary);
+    font-size: 0.85em;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.tier-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75em;
+    font-weight: 600;
+}
+
+.tier-1 { background: rgba(88,166,255,0.2); color: var(--tier1); }
+.tier-2 { background: rgba(63,185,80,0.2); color: var(--tier2); }
+.tier-3 { background: rgba(210,153,34,0.2); color: var(--tier3); }
+.tier-4 { background: rgba(139,148,158,0.2); color: var(--tier4); }
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 4px;
+}
+
+.status-active { background: var(--success); }
+.status-semi-active { background: var(--warning); }
+.status-inactive { background: var(--danger); }
+.status-unknown { background: var(--text-muted); }
+
+.video-embed {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    margin: 16px 0;
+}
+
+.video-embed iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.transcript-tabs {
+    display: flex;
+    gap: 0;
+    margin-bottom: 0;
+    border-bottom: 2px solid var(--border);
+}
+.transcript-tab {
+    padding: 0.5rem 1rem;
+    background: var(--bg-secondary);
+    color: var(--text-muted);
+    border: 1px solid var(--border);
+    border-bottom: none;
+    cursor: pointer;
+    font-size: 0.85rem;
+    border-radius: 6px 6px 0 0;
+}
+.transcript-tab:hover {
+    color: var(--text);
+}
+.transcript-tab.active {
+    background: var(--bg-primary);
+    color: var(--accent);
+    border-color: var(--accent);
+    border-bottom: 2px solid var(--bg-primary);
+    margin-bottom: -2px;
+}
+.transcript-viewer {
+    border: 1px solid var(--border);
+    border-top: none;
+    border-radius: 0 0 8px 8px;
+    max-height: 600px;
+    overflow-y: auto;
+    background: var(--bg-primary);
+    padding: 1rem;
+    position: relative;
+}
+.transcript-loading {
+    text-align: center;
+    padding: 2rem;
+    color: var(--text-secondary);
+    font-style: italic;
+}
+.transcript-panel {
+    display: none;
+}
+.transcript-panel.active {
+    display: block;
+}
+.transcript-line {
+    display: flex;
+    gap: 0.75rem;
+    padding: 0.25rem 0;
+    border-bottom: 1px solid var(--bg-secondary);
+}
+.transcript-line:hover {
+    background: var(--bg-secondary);
+}
+.timestamp {
+    color: var(--accent);
+    font-family: monospace;
+    font-size: 0.85rem;
+    min-width: 4em;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+.timestamp:hover {
+    text-decoration: underline;
+}
+.transcript-text {
+    flex: 1;
+    line-height: 1.5;
+}
+.transcript-plain {
+    white-space: pre-wrap;
+    line-height: 1.7;
+    max-width: 80ch;
+}
+.expand-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    background: var(--bg-secondary);
+    color: var(--text-muted);
+    border: 1px solid var(--border);
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    z-index: 10;
+}
+.expand-btn:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+.transcript-viewer.fullscreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    max-height: 100vh;
+    z-index: 1000;
+    border-radius: 0;
+    padding: 2rem;
+    font-size: 1.1rem;
+}
+.transcript-viewer.fullscreen .expand-btn {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+}
+
+.meta-table {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 16px 0;
+}
+
+.meta-table table { width: 100%; border-collapse: collapse; }
+.meta-table td { padding: 6px 0; }
+.meta-table td:first-child { color: var(--text-muted); width: 140px; }
+
+.search-box {
+    display: flex;
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px 16px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-size: 1em;
+    outline: none;
+}
+
+.search-box input:focus { border-color: var(--accent); }
+
+.search-box button {
+    padding: 12px 24px;
+    background: var(--accent-dim);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.search-box button:hover { background: var(--accent); }
+
+.search-results { margin: 16px 0; }
+
+.search-result {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.search-result h3 { margin: 0 0 4px 0; font-size: 1em; }
+.search-result p { margin: 4px 0; font-size: 0.85em; color: var(--text-muted); }
+.search-result .highlight { background: rgba(88,166,255,0.3); padding: 1px 3px; border-radius: 2px; }
+
+.creator-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    margin: 24px 0;
+}
+
+.creator-info { flex: 1; }
+
+.creator-description {
+    color: var(--text-secondary);
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+.platform-tag {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 0.75em;
+    font-weight: 600;
+    background: var(--bg-tertiary);
+    color: var(--text-secondary);
+    margin-left: 8px;
+}
+
+footer {
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border);
+    padding: 24px 0;
+    margin-top: 48px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.85em;
+}
+
+@media (max-width: 768px) {
+    .container { padding: 0 16px; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .card-grid { grid-template-columns: 1fr; }
+    .creator-header { flex-direction: column; }
+    h1 { font-size: 1.5em; }
+}
+
+/* Forum styles */
+.forum-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.9em;
+}
+.forum-table th {
+    text-align: left;
+    padding: 8px 12px;
+    border-bottom: 2px solid var(--accent);
+    color: var(--accent);
+}
+.forum-table td {
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--border);
+}
+.forum-table tr:hover {
+    background: var(--bg-secondary);
+}
+.forum-table a {
+    color: var(--accent);
+    text-decoration: none;
+}
+.forum-table a:hover {
+    text-decoration: underline;
+}
+.forum-post {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 1rem 0;
+    overflow: hidden;
+}
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 16px;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border);
+    font-size: 0.85em;
+}
+.post-author {
+    font-weight: 600;
+    color: var(--accent);
+}
+.post-date {
+    color: var(--text-secondary);
+}
+.post-number {
+    color: var(--text-secondary);
+    font-size: 0.8em;
+}
+.post-body {
+    padding: 16px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+/* Theme tags */
+.theme-tag {
+    display: inline-block;
+    font-size: 0.75em;
+    padding: 2px 8px;
+    border-radius: 12px;
+    margin: 2px 3px 2px 0;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    text-decoration: none;
+}
+.theme-tag:hover {
+    filter: brightness(1.2);
+    text-decoration: none;
+}
+.theme-cgh { background: #1a4b8c33; color: #58a6ff; border: 1px solid #58a6ff44; }
+.theme-dcg { background: #8b5cf633; color: #a78bfa; border: 1px solid #a78bfa44; }
+.theme-denisyuk { background: #f59e0b33; color: #fbbf24; border: 1px solid #fbbf2444; }
+.theme-transmission { background: #10b98133; color: #34d399; border: 1px solid #34d39944; }
+.theme-rainbow { background: #ec489933; color: #f472b6; border: 1px solid #f472b644; }
+.theme-laser { background: #ef444433; color: #f87171; border: 1px solid #f8717144; }
+.theme-emulsion { background: #8b5cf633; color: #c4b5fd; border: 1px solid #c4b5fd44; }
+.theme-exhibition { background: #06b6d433; color: #22d3ee; border: 1px solid #22d3ee44; }
+.theme-artist { background: #f9731633; color: #fb923c; border: 1px solid #fb923c44; }
+.theme-education { background: #84cc1633; color: #a3e635; border: 1px solid #a3e63544; }
+.theme-history { background: #a78bfa33; color: #c4b5fd; border: 1px solid #c4b5fd44; }
+.theme-industry { background: #14b8a633; color: #2dd4bf; border: 1px solid #2dd4bf44; }
+.theme-metasurface { background: #6366f133; color: #818cf8; border: 1px solid #818cf844; }
+.theme-display { background: #0ea5e933; color: #38bdf8; border: 1px solid #38bdf844; }
+.theme-portrait { background: #e879f933; color: #d8b4fe; border: 1px solid #d8b4fe44; }
+.theme-abstract { background: #f43f5e33; color: #fb7185; border: 1px solid #fb718544; }
+.theme-medical { background: #22c55e33; color: #4ade80; border: 1px solid #4ade8044; }
+.theme-security { background: #eab30833; color: #facc15; border: 1px solid #facc1544; }
+.theme-sound { background: #7c3aed33; color: #a78bfa; border: 1px solid #a78bfa44; }
+.theme-general { background: #64748b33; color: #94a3b8; border: 1px solid #94a3b844; }
+
+.theme-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0;
+}
+.theme-card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem;
+    text-decoration: none;
+    color: var(--text-secondary);
+    transition: border-color 0.2s;
+}
+.theme-card:hover {
+    border-color: var(--accent);
+    color: var(--text-primary);
+    text-decoration: none;
+}
+.theme-card h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+.theme-card .theme-count {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+.theme-card .theme-desc {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    margin-top: 0.4rem;
+}
+
+.theme-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 1rem 0;
+}
+.theme-filter-btn {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    padding: 4px 12px;
+    border-radius: 16px;
+    cursor: pointer;
+    font-size: 0.85em;
+    transition: all 0.15s;
+}
+.theme-filter-btn:hover {
+    background: var(--accent);
+    color: #000;
+    border-color: var(--accent);
+}
+.theme-filter-btn.active {
+    background: var(--accent);
+    color: #000;
+    border-color: var(--accent);
+}
+</style>
+    <style>
+    .thread-nav { display: flex; justify-content: space-between; align-items: center; margin: 1rem 0; gap: 0.5rem; flex-wrap: wrap; }
+    .thread-nav a { padding: 0.5rem 1rem; background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 6px; text-decoration: none; color: var(--text-primary); font-size: 0.9em; max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .thread-nav a:hover { background: var(--accent); color: #000; }
+    .author-list { margin: 0.5rem 0; }
+    .author-list a { color: var(--accent); }
+    </style>
+</head>
+<body>
+<header>
+<div class="container">
+<div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none;">🔬 <span>Holography</span> Corpus</a></div>
+<nav>
+<a href="../index.html">Home</a>
+<a href="../creators/index.html">Creators</a>
+<a href="../themes/index.html">Themes</a>
+<a href="../forum/index.html">Forum</a>
+<a href="../search/index.html">Search</a>
+<a href="../ask/index.html">Ask</a>
+</nav>
+</div>
+</header>
+<main class="container">
+    <div class="thread-nav"><a href="11511.html" class="prev-thread">← Can DCG be coated directly on spin coater?</a><a href="DCG.html">↑ DCG - Dichromated Gelatin</a><a href="11504.html" class="next-thread">Strange silver DCG hologram →</a></div>
+    <h1>Spectrally sensitized ferric gelatin (FEG)</h1>
+    <div class="meta-table"><table>
+        <tr><td>Forum</td><td><a href="DCG.html">DCG - Dichromated Gelatin</a></td></tr>
+        <tr><td>Posts</td><td>3</td></tr>
+        <tr><td>Views</td><td>49</td></tr>
+        <tr><td>Started</td><td>Wed Nov 18, 2026 10:11 am</td></tr>
+        <tr><td>Authors</td><td class="author-list"><a href="../authors/martin.html">Martin</a> · <a href="../authors/manul.html">Manul</a></td></tr>
+        <tr><td>Original</td><td><a href="https://holographyforum.org/viewtopic.php?t=11510" target="_blank">View on holographyforum.org ↗</a></td></tr>
+    </table></div>
+
+    <h2>Discussion</h2>
+    
+        <div class="forum-post">
+            <div class="post-header">
+                <span class="post-author">Martin</span>
+                <span class="post-date">Wed Nov 18, 2026 10:11 am</span>
+                <span class="post-number">#1</span>
+            </div>
+            <div class="post-body">Among the possible gelatin-based dichromate replacements (ferric gelatin, diazo gelatin, manganese gelatin), ferric gelatin looks like the most promising.<br><br>It appears that there has been some discussion about ferric gelatin (FEG) on Facebook recently. It was dealing with spectral sensitization, I was told (being not on FB). Right at the start around 2008 I was looking for options to spectrally sensitize ferric gelatin. Unfortunately, with pure ferric gelatin, based on FAO or FAC, I did not manage to get consistent results.<br><br>Shortly later I turned to adding a monomer to FEG. The monomer N,N′-Methylenebisacrylamide (MBA) did dramatically enhance speed. However, relying but on FAC or FAO in absence of a sensitizing dye, limits the spectral range from UV-A to the blue-green.<br><br>Of course, in order to get &quot;panchromatic&quot; response from UV to IR one has to add one or more sensitizing dyes + an electron donor to the ferric gelatin. MBA (or some similar monomer) has to be present in that case. By the way, MBA used to be considered &quot;low hazardous&quot; until shortly. Therefore it was relatively easy to get. Now things have become more complicated. <br><br>I followed Jeff Blyth&#x27;s idea of combining an amine like DABCO with EDTA . This was mentioned in &quot;An aqueous photopolymer for classroom holography&quot; ([https://holowiki.org/w/images/3/3f/60208346.pdf](https://holowiki.org/w/images/3/3f/60208346.pdf)). Getting DABCO turned out to be difficult. So I switched to triethanolamine (TEOA or TEA). I prepared a stock solution, labeled &quot;Blyth&quot;:<br><br>TEA 40g<br><br>EDTA 30g<br><br>water 50g <br><br>The quantity of the ferric component is extremely low compared to what has been mentioned on FB.<br><br>My <strong>stock solutions</strong>:<br><br>- <strong>gelatin, 10%</strong>(for many years I have been working with Gelita culinary gelatin (porcine type B). I used to add a few drops of a paraben as a preservative. That keeps the 10% gelatin stock OK for up to two years in a refrigerator. Prior to use the necessary amount of gelatin is being heated in a microwave oven for a few seconds. <br><br>- <strong>Ferric ammonium oxalate (FAO), 10%</strong><br><br>- <strong>dye solutions: 1% in ethanol</strong><br><br>These solutions are kept in glass bottles with pipettes.<br><br>So a standard FEG solution, ready to coat might look like this:<br><br>gelatin, 10%: 4g<br><br>FAO, 10% 4 drops (= ~ 0,27g)<br><br>&quot;Blyth&quot;: 4 drops (= ~ 0,30g)<br><br>MBA, 3%: 6 drops (= ~ 0,21g)<br><br>dye solution, 1%: 4 drops (= ~ 0.08g)<br><br>Among the dyes I used were: <br><br>Acridine orange, Acriflavine, Auramine, Azure C, Eosin, Erythrosine, Fluorescein, Methylene blue, Phenosafranine, Safranine-O, Thionine, Toluidine blue, Rhodamine 6G, Uranine.<br><br>Methylene blue, Erythrosine and Phenosafranine became kind of my favorites. It is of course possible to put several dyes into the FEG mixture, allowing for RGB exposures.<br><br>For development I used to have 2 - 3% hydrogen peroxide. Most of the time however, I simply rely on diluted (H2O2 based) household bleach. Five seconds in the bleach will do the job. The temperature of the subsequent water bath may be of importance though. Certain types of gelatin suffer from layer damage if water temperature is in excess of 20C or so. Once the layer has been well rinsed, it easily survives the 30C (or more) of the swelling bath.<br><br>Speaking of gelatin, to this date it remains a mystery to me is, why certain types of gelatin are not fit for ferric sensitization whereas others perform outstandingly.</div>
+        </div>
+        <div class="forum-post">
+            <div class="post-header">
+                <span class="post-author">Manul</span>
+                <span class="post-date">Wed Nov 18, 2026 4:00 pm</span>
+                <span class="post-number">#2</span>
+            </div>
+            <div class="post-body">Hello Martin! Your post is very timely. I recently started learning cyanotype, and I accidentally managed to increase the photosensitivity of ammonium iron citrate by 5 times. I won&#x27;t reveal the secret of this sensitization for now, but the sensitivity has become higher than that of ammonium iron oxalate. I even got a relief photograph because of the overheated gelatin. Unfortunately, I don&#x27;t have lasers right now to test the recipe for holography. Can you show photos of your iron-based works?<br><br>Different types of gelatin have different molecular weight distributions. In general, type B gelatin was never used in the Soviet school of holography, only type A. This is due to the structure of gelatin, a certain ratio of acid residues, and the isoelectric point. I recommend that you try porcine type A gelatin.<br><br>If you want it slightly more explicit: &quot;By &#x27;10% ferric ammonium oxalate&#x27; do you mean 10% relative to the weight of gelatin, or 10% relative to the weight of the solution?&quot; And what emulsion thickness did you coat? 1% dye is very much.&quot;<br><br>Slightly more polished version: &quot;And what thickness of emulsion did you apply? 1% dye is a lot.<br><br>I support your idea that the iron system is the future. Do you have any ideas on how to boost this system? Could you share literature describing how EDTA works in combination with triethanolamine?</div>
+        </div>
+        <div class="forum-post">
+            <div class="post-header">
+                <span class="post-author">Martin</span>
+                <span class="post-date">Thu Nov 19, 2026 4:39 am</span>
+                <span class="post-number">#3</span>
+            </div>
+            <div class="post-body">&gt; <strong>Manulwrote:↑Wed Nov 18, 2026 4:00 pm:</strong> Hello Martin! Your post is very timely. I recently started learning cyanotype, and I accidentally managed to increase the photosensitivity of ammonium iron citrate by 5 times. I won&#x27;t reveal the secret of this sensitization for now, but the sensitivity has become higher than that of ammonium iron oxalate. I even got a relief photograph because of the overheated gelatin. Unfortunately, I don&#x27;t have lasers right now to test the recipe for holography. Can you show photos of your iron-based works?<br><br>In respect to photo speed adding MBA to FEG was kind of a game changer. It gives the sysrtem an incredible boost. FAO turned out to perform better in that environment.<br><br>As for producing photographic/holographic relief, ferric oxalate or, to some extent ferric chloride, might be interesting options.<br><br>Regarding the photos, I do not have much to show except for holograms of coins. I think I posted some photos in the early days of FEG that were meant to demonstrate that there was absolutely no difference with a DCG hologram.<br><br>For my tests I largely rely on &quot;Alibaba&quot; laser modules that provide very limited coherence length. Sometimes, particularly regarding the red ones I am not even sure about the exact wavelength they emit. But they are incredibly cheap and extremely handy to test small bits of recording materials.<br><br>&gt; Different types of gelatin have different molecular weight distributions. In general, type B gelatin was never used in the Soviet school of holography, only type A. This is due to the structure of gelatin, a certain ratio of acid residues, and the isoelectric point. I recommend that you try porcine type A gelatin.If you want it slightly more explicit: &quot;By &#x27;10% ferric ammonium oxalate&#x27; do you mean 10% relative to the weight of gelatin, or 10% relative to the weight of the solution?&quot; And what emulsion thickness did you coat? 1% dye is very much.&quot;Slightly more polished version: &quot;And what thickness of emulsion did you apply? 1% dye is a lot.<br><br>Sorry for being unclear. My 10% ferric ammonium oxalate stock solution was made of 10g (weight) FAO dissolved in 100ml (volume) water.<br><br>The usual amount of the ready-to-coat FEG solution (= roughly 4.0g in total) consists of:<br><br>- roughly 3.6g water<br><br>- 0.4g gelatin<br><br>- 0.027g FAO<br><br>- 0.066g MBA<br><br>- 0.30g TEA-EDTA (&quot;Blyth&quot;) solution<br><br>- 0.0008g dye<br><br>So, based on this, the gelatin/ferric ratio here is far from what you would expect from cyanotype technology.<br><br>[/quote]<br><br>I support your idea that the iron system is the future. Do you have any ideas on how to boost this system? Could you share literature describing how EDTA works in combination with triethanolamine?<br><br>[/quote]<br><br>Boosting speed: add MBA.<br><br>As already mentioned, the amine-EDTA system is explained here:[https://holowiki.org/w/images/3/3f/60208346.pdf](https://holowiki.org/w/images/3/3f/60208346.pdf) Since DABCO-EDTA provides faster dye bleaching than TEA-EDTA, you will experience more &quot;boost&quot;.</div>
+        </div>
+
+    <div class="thread-nav"><a href="11511.html" class="prev-thread">← Can DCG be coated directly on spin coater?</a><a href="DCG.html">↑ DCG - Dichromated Gelatin</a><a href="11504.html" class="next-thread">Strange silver DCG hologram →</a></div>
+
+    <h2>Related Topics</h2><div class="card-grid">
+            <a href="2769.html" class="card">
+                <h3>Potassium Permanganate and Eosin Y Sensitized Gelatin</h3>
+                <div class="card-meta">General Holography (old) · 4 posts</div>
+            </a>
+            <a href="11494.html" class="card">
+                <h3>gelatin turbidity</h3>
+                <div class="card-meta">DCG - Dichromated Gelatin · 4 posts</div>
+            </a>
+            <a href="965348.html" class="card">
+                <h3>Over the past year, I&#x27;ve been working on Dichromated gelatin (DCG) hol</h3>
+                <div class="card-meta">Facebook Holography Forum · 1 posts</div>
+            </a>
+            <a href="11392.html" class="card">
+                <h3>Two-layer gelatin emulsions?</h3>
+                <div class="card-meta">Techniques · 6 posts</div>
+            </a>
+            <a href="11286.html" class="card">
+                <h3>gelatin tests</h3>
+                <div class="card-meta">DCG - Dichromated Gelatin · 17 posts</div>
+            </a>
+            <a href="11173.html" class="card">
+                <h3>Diazo (Speedball) gelatin hologram</h3>
+                <div class="card-meta">DCG - Dichromated Gelatin · 34 posts</div>
+            </a></div>
+
+</main>
+<footer><div class="container"><p>Holography Corpus · Forum Archive</p></div></footer>
+</body>
+</html>
